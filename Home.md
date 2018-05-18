@@ -14,3 +14,5 @@
 ### Контакты
 
 web https://threads.im
+
+mailto customer@threads.im
