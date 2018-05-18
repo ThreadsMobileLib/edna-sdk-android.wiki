@@ -9,3 +9,6 @@
 * `setScrollChatToEndIfUserTyping(final boolean scroll)` -  true - при открытии экранной клавиатуры чат всегда прокручивается к последнему сообщению, false - при открытии клавиатуры пользователь остается на текущей позиции истории чата (она поднимается на высоту клавиатуры), по-умолчанию `false`
 * `setHistoryLoadingCount(final int count)` - количество сообщений, загружаемых при запросе истории, по-умолчанию `50`
 * `setCanShowSpecialistInfo(final boolean show)` - можно ли открыть экран с информацией об операторе, по-умолчанию `true`
+
+#### Методы `ChatController`
+* `static void logoutClient(final Context ctx, final String clientId)` - Перестать получать сообщения для клиента с указанным `clientId`
