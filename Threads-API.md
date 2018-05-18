@@ -1,4 +1,5 @@
 #### ChatStyle
 
-`ChatStyle.ChatStyleBuilder getBuilder getBuilder(final Context ctx, final String clientId, final String userName, final String data)` - Установка настроек чата, где `clientId` - идентификатор клиента, `userName` - имя клиента, `data` - кастомные данные приложения.
+`ChatStyle.ChatStyleBuilder`:  
+* `getBuilder(final Context ctx, final String clientId, final String userName, final String data)` - Получение билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента, `userName` - имя клиента, `data` - кастомные данные приложения.
 
