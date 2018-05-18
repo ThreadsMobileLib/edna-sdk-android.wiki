@@ -12,3 +12,7 @@
 
 #### Методы `ChatController`
 * `static void logoutClient(final Context ctx, final String clientId)` - Перестать получать сообщения для клиента с указанным `clientId`
+* `static void setFullPushListener(final FullPushListener fullPushListener)` - Установить слушателя полных сообщений
+* `static void removeFullPushListener()` - убрать слушателя полных сообщений
+* `static void setShortPushListener(final ShortPushListener shortPushListener)` - Установить слушателя пуш-сообщений
+* `static void removeShortPushListener()` - убрать слушателя пуш-сообщений
