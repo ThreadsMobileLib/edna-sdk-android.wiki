@@ -1,5 +1,11 @@
-#### Методы класса ChatStyle
+#### Методы `ChatStyle.ChatStyleBuilder`
 
-`ChatStyle.ChatStyleBuilder`:  
-* `getBuilder(final Context ctx, final String clientId, final String userName, final String data)` - Получение билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента, `userName` - имя клиента, `data` - кастомные данные приложения.
 
+* static `getBuilder(final Context ctx, final String clientId, final String userName, final String data)` -  создание билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента (обязательный параметр), `userName` - имя клиента (может быть пустым), `data` - кастомные данные приложения (может быть пустым).
+* `showChatBackButton(final boolean showBackButton)` - показывать ли кнопку “Назад” в тулбаре, по-умолчанию `false`
+* `setShowConsultSearching(final boolean show)` - показывать ли прогресс при поиске оператора, по-умолчанию `false`
+* `setIsClientIdEncrypted(final boolean encrypted)` - зашифрован ли clienId, по-умолчанию `false`
+* `setDebugLoggingEnabled(boolean enabled)` - писать ли дебаг сообщения в лог, по-умолчанию `false`
+* `setScrollChatToEndIfUserTyping(final boolean scroll)` -  true - при открытии экранной клавиатуры чат всегда прокручивается к последнему сообщению, false - при открытии клавиатуры пользователь остается на текущей позиции истории чата (она поднимается на высоту клавиатуры), по-умолчанию `false`
+* `setHistoryLoadingCount(final int count)` - количество сообщений, загружаемых при запросе истории, по-умолчанию `50`
+* `setCanShowSpecialistInfo(final boolean show)` - можно ли открыть экран с информацией об операторе, по-умолчанию `true`
