@@ -1,7 +1,7 @@
 #### Методы `ChatStyle.ChatStyleBuilder`
 
 
-* static `getBuilder(final Context ctx, final String clientId, final String userName, final String data)` -  создание билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента (обязательный параметр), `userName` - имя клиента (может быть пустым), `data` - кастомные данные приложения (может быть пустым).
+* `static getBuilder(final Context ctx, final String clientId, final String userName, final String data)` -  создание билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента (обязательный параметр), `userName` - имя клиента (может быть пустым), `data` - кастомные данные приложения (может быть пустым).
 * `showChatBackButton(final boolean showBackButton)` - показывать ли кнопку “Назад” в тулбаре, по-умолчанию `false`
 * `setShowConsultSearching(final boolean show)` - показывать ли прогресс при поиске оператора, по-умолчанию `false`
 * `setIsClientIdEncrypted(final boolean encrypted)` - зашифрован ли clienId, по-умолчанию `false`
