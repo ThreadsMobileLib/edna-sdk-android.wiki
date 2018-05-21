@@ -17,3 +17,7 @@
 * `static void setShortPushListener(final ShortPushListener shortPushListener)` - Установить слушателя пуш-сообщений
 * `static void removeShortPushListener()` - убрать слушателя пуш-сообщений
 * `static void setPendingIntentCreator(final PendingIntentCreator pendingIntentCreator)` - Установить объект отвечающий за переход по тапу на Push-уведомление. Без переопределения этого параметра будет открываться основной экран библиотеки - `ChatActivity`.
+* 
+* `static void setUnreadMessagesCountListener(final UnreadMessagesCountListener unreadMessagesCountListener)` - Установить слушателя количества непрочитанных сообщений. **Важно!** В целях защиты от утечек памяти хранение слушателя в библиотеке реализовано через *WeakReference* - убедитесь, что ссылка на него сохранена в переменную в вашем приложении.
+* `static void removeUnreadMessagesCountListener()` - убрать слушателя непрочитанных. Например, для вызова в `onDestroy` у `Activity` или `onDestroyView` у `Fragment`.
+* `static void getUnreadMessagesCount(final Context context, final ChatController.UnreadMessagesCountListener unreadMessagesCountListener)` - запросить обновление счетчика непрочитанных - результат будет отправлен в слушателя
