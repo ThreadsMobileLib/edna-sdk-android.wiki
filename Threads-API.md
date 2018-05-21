@@ -16,3 +16,4 @@
 * `static void removeFullPushListener()` - убрать слушателя полных сообщений
 * `static void setShortPushListener(final ShortPushListener shortPushListener)` - Установить слушателя пуш-сообщений
 * `static void removeShortPushListener()` - убрать слушателя пуш-сообщений
+* `static void setPendingIntentCreator(final PendingIntentCreator pendingIntentCreator)` - Установить объект отвечающий за переход по тапу на Push-уведомление. Без переопределения этого параметра будет открываться основной экран библиотеки - `ChatActivity`.
