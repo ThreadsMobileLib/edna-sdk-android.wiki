@@ -1,7 +1,15 @@
 #### Методы `ChatStyle.ChatStyleBuilder`
 
 
-* `static getBuilder(final Context ctx, final String clientId, final String userName, final String data)` -  создание билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента (обязательный параметр), `userName` - имя клиента (может быть пустым), `data` - кастомные данные приложения (может быть пустым).
+* `static getBuilder(final Context ctx, final String clientId, final String userName, final String data)` -  создание билдера чат стиля с установкой базовых настроек чата, где `clientId` - идентификатор клиента (обязательный параметр), `userName` - имя клиента (может быть пустым), `data` - кастомные данные приложения (может быть пустым)
+  * `data` - строка в виде json, в которые можно передать кастомные параметры пользователя. Параметры которые будут отображены в общей информации о клиенте:  
+    ``` 
+    {
+      "name": "Name Surname",
+      "phone": "+7-999-999-99-99",
+      "email": "e@mail.com"
+    }
+    ```
 * `setAppMarker(String appMarker)` - Устанавливает маркер приложения (используется для подключения нескольких приложений к одному серверу или реализации нескольких чатов в одном приложении)
 * `showChatBackButton(final boolean showBackButton)` - показывать ли кнопку “Назад” в тулбаре, по-умолчанию `false`
 * `setShowConsultSearching(final boolean show)` - показывать ли прогресс при поиске оператора, по-умолчанию `false`
