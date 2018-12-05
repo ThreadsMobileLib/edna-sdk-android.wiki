@@ -30,3 +30,11 @@
 * `static void setUnreadMessagesCountListener(UnreadMessagesCountListener unreadMessagesCountListener)` - Установить слушателя количества непрочитанных сообщений. **Важно!** В целях защиты от утечек памяти хранение слушателя в библиотеке реализовано через *WeakReference* - убедитесь, что ссылка на него сохранена в переменную в вашем приложении.
 * `static void removeUnreadMessagesCountListener()` - убрать слушателя непрочитанных. Например, для вызова в `onDestroy` у `Activity` или `onDestroyView` у `Fragment`.
 * `static void getUnreadMessagesCount(Context context, ChatController.UnreadMessagesCountListener unreadMessagesCountListener)` - запросить обновление счетчика непрочитанных - результат будет отправлен в слушателя
+
+#### Дополнительно
+* Включение дебаг-логирования пуш-библиотеки в AndroidManifest.xml:
+  ```
+  <meta-data   
+	android:name="com.pushserver.android.logs"   
+	android:value="true" />    
+  ```
