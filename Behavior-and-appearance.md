@@ -95,32 +95,32 @@ The welcome screen is displayed when there are no messages in the chat
 * `R.dimen.welcome_screen_title` - the font size of the title on the welcome screen
 * `R.dimen.welcome_screen_subtitle` - the font size of text under the title on the welcome screen
 
-#### Заголовок экрана чата
-* `R.string.threads_contact_center` - текст по-умолчанию в тулбаре чата, высвечивается когда нет активной беседы или собеседник отключился от неё (умол. "Контакт центр")
-* `R.string.threads_operator_subtitle` - текст в подзаголовке тулбара после подключения оператора (умол. "Оператор")
-* `R.color.threads_chat_toolbar` - цвет тулбара в экранах чата (не касается экранов галереи изображений и камеры) и заголовка в диалоге “быстрого ответа”, открываемого из пуш-сообщения
-* `R.color.threads_chat_toolbar_text` - цвет шрифтов  а также иконок в тулбаре экранов чата (не касается экранов галереи изображений и камеры)
-* `R.color.threads_chat_status_bar` - цвет статус-бара экранов (не касается экранов галереи изображений и камеры)
-* `R.color.threads_chat_toolbar_menu_item` - цвет текста выпадающего списка меню
-* `R.color.threads_chat_toolbar_hint` - цвет подсказки в поиске в тулбаре
+#### Title of the chat screen
+* `R.string.threads_contact_center` - default text in the chat toolbar, displayed when there is no active chat or the other party has left the chat (by default "Contact center")
+* `R.string.threads_operator_subtitle` - text of the toolbar subtitle after an operator has left the chat (by default "Operator")
+* `R.color.threads_chat_toolbar` - цthe color of the toolbar on the chat screens (except the screens of the image and camera gallery) and the subtitle of the “quick answer” chat opened by a push notification
+* `R.color.threads_chat_toolbar_text` - the color of fonts and icons on the toolbar in the chat screens (except the screens of the image and camera gallery
+* `R.color.threads_chat_status_bar` - the color of the status bar on the chat screens (except the screens of the image and camera gallery)
+* `R.color.threads_chat_toolbar_menu_item` - the color of the text of the drop-down menu list
+* `R.color.threads_chat_toolbar_hint` - – the color of the hints in the toolbar search
 
-#### Основная область чата
-* `R.color.threads_chat_background` - цвет фона экранов чата и диалога “быстрого ответа” (не касается экранов галереи изображений и камеры)
-* `R.color.threads_chat_highlighting` - цвет подсветки сообщений, найденных в результате поиска по сообщениям
-* `R.color.threads_chat_incoming_message_bubble` - цвет “пузырьков” входящих сообщений. Также отвечает за цвет иконок в сообщениях пользователя
-* `R.color.threads_chat_outgoing_message_bubble` - цвет “пузырьков” исходящих сообщений. Также отвечает за цвет иконок во входящих сообщениях
-* `R.drawable.thread_incoming_bubble` - фон для сообщения оператора (лучше использовать формат 9.png, в приложении используется [[файл|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/app_operator_bubble.9.png]])
-* `R.drawable.thread_outgoing_bubble` - фон для сообщения клиента (лучше использовать формат 9.png, в приложении используется [[файл|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/app_user_bubble.9.png]])
-* `R.color.threads_chat_icons_tint` - цвет основных иконок чата (отправка сообщение/приложения файла, иконок в тулбаре во время цитирования) а также иконок файлов на экране списка файлов
-* `R.color.threads_chat_connection_message` - цвет текста сообщения о подключении/отключении оператора
-* `R.color.threads_chat_system_message` - цвет системных сообщений чата (typing, даты, опросы, запрос на завершение чата, кол-во непрочитанных сообщений)
-* `R.color.threads_icon_and_separators_color` - цвет сепараторов 
-* `R.drawable.threads_operator_avatar_placeholder` - аватар  во входящих сообщений по-умолчанию (или в случае ошибки его получения с сервера)
-* `R.dimen.threads_operator_photo_size` - размер аватара агента для обычных сообщений (по умол. 40dp). Чтобы не показывать аватар - укажите здесь размер 0. Отдельного параметра "не показывать аватар" нет.
-* `R.dimen.threads_system_operator_photo_size` - размер аватара агента для системных сообщений (подключился/покинул диалог) (по умол. 40dp).  Чтобы не показывать аватар - укажите здесь размер 0. Отдельного параметра "не показывать аватар" нет.
-* `R.drawable.threads_image_placeholder` - изображение-заглушка для незагруженных изображений
+#### Main chat section
+* `R.color.threads_chat_background` - the color of the chat section background and “quick answer” chat (except the screens of the image and camera gallery)
+* `R.color.threads_chat_highlighting` - the color of messages found as a result of message search
+* `R.color.threads_chat_incoming_message_bubble` - цthe color of an incoming message bubble. Also the color of icons in the client’s messages
+* `R.color.threads_chat_outgoing_message_bubble` - the color of an outgoing message bubble. Also the color of icons in the operator’s messages
+* `R.drawable.thread_incoming_bubble` - the background of operator’s messages (recommended to use the format 9.png, the file is used in the application)
+* `R.drawable.thread_outgoing_bubble` - the background of client’s messages (recommended to use the format 9.png, the file is used in the application)
+* `R.color.threads_chat_icons_tint` - the color of the main icons (send message /file attachment, toolbar icons while quoting) and file icons in the file list window
+* `R.color.threads_chat_connection_message` - the color of a message showing operator joining/leaving the chat
+* `R.color.threads_chat_system_message` - the color of the chat system messages (typing, dates, surveys, chat closing request, number of unread messages)
+* `R.color.threads_icon_and_separators_color` - the color of separators
+* `R.drawable.threads_operator_avatar_placeholder` - the default avatar for the incoming messages (or in case of download failure from the server)
+* `R.dimen.threads_operator_photo_size` - agent’s avatar size in case of standard messages (by default 40dp). To completely hide avatar – indicate size 0. There is no parameter “do not show the avatar”
+* `R.dimen.threads_system_operator_photo_size` - agent’s avatar size in case of system messages (by default 40dp). To completely hide avatar – indicate size 0. There is no parameter “do not show the avatar”
+* `R.drawable.threads_image_placeholder` - the stub image for the unload images
 
-#### Статусы доставки сообщений
+#### Message delivery status
 * `R.color.threads_incoming_message_text` - цвет шрифта входящих сообщений
 * `R.color.threads_outgoing_message_text` - цвет шрифта исходящих сообщений
 * `R.color.threads_operator_message_timestamp` - цвет времени сообщений оператора
