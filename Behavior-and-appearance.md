@@ -121,80 +121,80 @@ The welcome screen is displayed when there are no messages in the chat
 * `R.drawable.threads_image_placeholder` - the stub image for the unload images
 
 #### Message delivery status
-* `R.color.threads_incoming_message_text` - цвет шрифта входящих сообщений
-* `R.color.threads_outgoing_message_text` - цвет шрифта исходящих сообщений
-* `R.color.threads_operator_message_timestamp` - цвет времени сообщений оператора
-* `R.color.threads_user_message_timestamp` - цвет времени сообщений клиента
-* `R.color.threads_outgoing_message_time` - цвет времени в исходящих сообщениях с изображением
-* `R.color.threads_outgoing_time_underlay` - цвет подложки под временем в исходящих сообщениях с изображением
-* `R.color.threads_incoming_message_time` - цвет времени во входящих сообщениях с изображением
-* `R.color.threads_incoming_time_underlay` - цвет подложки под временем во входящих сообщениях с изображением
-* `R.color.threads_outgoing_message_sent_icon` - цвет иконки статуса "Отправлено" (галочка) на сообщении клиента
-* `R.color.threads_outgoing_message_received_icon` - цвет иконки статуса "Прочитано" (двойная галочка) на сообщении клиента
-* `R.color.threads_outgoing_message_not_send_icon` - цвет иконки статуса "Не отправлено" на сообщении клиента
-* `R.color.threads_outgoing_message_image_sent_icon` - цвет иконки статуса "Отправлено" (галочка) на сообщении с изображением
-* `R.color.threads_outgoing_message_image_received_icon` - цвет иконки статуса "Прочитано" (двойная галочка) на сообщении с изображением
-* `R.color.threads_outgoing_message_image_not_send_icon` - цвет иконки статуса "Не отправлено" на сообщении  с изображением
-* `R.drawable.threads_message_sent` - иконка статуса "Отправлено" (галочка) на сообщении клиента
-* `R.drawable.threads_message_received` - иконка статуса "Прочитано" (двойная галочка) на сообщении клиента
-* `R.drawable.threads_message_waiting` - иконка статуса "Не отправлено" на сообщении клиента
-* `R.drawable.threads_message_image_sent` - иконка статуса "Отправлено" (галочка) на сообщении с изображением
-* `R.drawable.threads_image_message_received` - иконка статуса "Прочитано" (двойная галочка) на сообщении с изображением
-* `R.drawable.threads_message_image_waiting` - иконка статуса "Не отправлено" на сообщении с изображением
-* `R.drawable.timestamp_incoming_underlayer` - бэкграунд подложки под временем на входящем сообщении с изображением
-* `R.drawable.timestamp_outgoing_underlayer` - бэкграунд подложки под временем на исходящем сообщении с изображением
+* `R.color.threads_incoming_message_text` - the font color of the incoming messages
+* `R.color.threads_outgoing_message_text` - the font color of the outgoing messages
+* `R.color.threads_operator_message_timestamp` - the color of the time of operator’s messages
+* `R.color.threads_user_message_timestamp` - the color of the timestamp of client’s messages
+* `R.color.threads_outgoing_message_time` - the color of the timestamp of outgoing messages containing images
+* `R.color.threads_outgoing_time_underlay` - the color of the background of the time of outgoing messages containing images
+* `R.color.threads_incoming_message_time` - the color of the timestamp of incoming messages containing images
+* `R.color.threads_incoming_time_underlay` - the color of the background of the time of incoming messages containing images
+* `R.color.threads_outgoing_message_sent_icon` - the color of the status icon “Sent” (tick) inside client’s message
+* `R.color.threads_outgoing_message_received_icon` - the color of the status icon “Read” (double tick) inside client’s message
+* `R.color.threads_outgoing_message_not_send_icon` - the color of the status icon “Not sent” inside client’s message
+* `R.color.threads_outgoing_message_image_sent_icon` - the color of the status icon “Sent” (tick) inside the message containing image
+* `R.color.threads_outgoing_message_image_received_icon` - the color of the status icon “Read” (double tick) inside the message containing image
+* `R.color.threads_outgoing_message_image_not_send_icon` - - the color of the status icon “Not sent” inside the message containing image
+* `R.drawable.threads_message_sent` - the icon “Sent” (tick) inside client’s message
+* `R.drawable.threads_message_received` - the icon “Read” (double tick) inside client’s message 
+* `R.drawable.threads_message_waiting` - the icon “Not sent” inside client’s message 
+* `R.drawable.threads_message_image_sent` - the status icon “Sent” (tick) inside the message containing image
+* `R.drawable.threads_image_message_received` - - the status icon “Read” (double tick) inside the message containing image
+* `R.drawable.threads_message_image_waiting` - the status icon “Not sent” inside the message containing image
+* `R.drawable.timestamp_incoming_underlayer` - the background of the time of incoming messages containing images
+* `R.drawable.timestamp_outgoing_underlayer` - the background of the time of outgoing messages containing images
 
-#### Экран истории файлов
-* `R.color.threads_files_medias_screen_background` - цвет фона экрана истории файлов
-* `R.color.threads_files_list` - цвет текста на экране истории файлов
+#### File histoty
+* `R.color.threads_files_medias_screen_background` - background color of the file history screen
+* `R.color.threads_files_list` - text color of the file history screen
 
-### Экран просмотра изображений
-* `R.color.threads_attachments_toolbar` - цвет тулбара
-* `R.color.threads_attachments_background` - цвет фон
-* `R.color.threads_attachments_author_text_color` - цвет автора
-* `R.color.threads_attachments_date_text_color` - цвет даты
-* `R.dimen.threads_attachments_author_text_size` - размерш шрифта автора
-* `R.dimen.threads_attachments_date_text_size` - размер шрифта даты
+### Image view
+* `R.color.threads_attachments_toolbar` - toolbar color
+* `R.color.threads_attachments_background` - background color
+* `R.color.threads_attachments_author_text_color` - author’s color
+* `R.color.threads_attachments_date_text_color` - date color
+* `R.dimen.threads_attachments_author_text_size` - author’s font size
+* `R.dimen.threads_attachments_date_text_size` - date font size
 
-#### Кнопка прокрутки чата к последнему сообщению и индикатор непрочитанных сообщений
-* `R.drawable.threads_scroll_down_btn_back` - иконка кнопки прокрутки чата к последнему сообщению
-* `R.color.threads_chat_unread_msg_sticker_background` - цвет индикатора о непрочитанных сообщениях
-* `R.color.threads_chat_unread_msg_count_text` - цвет текста на индикаторе о непрочитанных сообщениях
+#### Scroll to bottom button and number of unread messages
+* `R.drawable.threads_scroll_down_btn_back` - the icon of the scroll-to-last-message button
+* `R.color.threads_chat_unread_msg_sticker_background` - the color of the indicator showing the number of under messages
+* `R.color.threads_chat_unread_msg_count_text` - the text color of the indicator showing the number of under messages
 
-#### Поле ввода сообщения
-* `R.color.threads_input_hint` - цвет текста подсказок в виджетах ввода текста
-* `R.color.threads_input_background` - цвет фона поля ввода текста
-* `R.color.threads_input_text` - цвет шрифта поля ввода сообщения
-* `R.drawable.threads_ic_attachment_button` - иконка кнопки прикрепления файлов
-* `R.drawable.threads_ic_send_button` - иконка кнопки отправки сообщений
-* `R.string.threads_input_hint` - подсказка в поле ввода сообщения
-* `R.dimen.threads_input_height` - высота поля ввода сообщения
-* `R.drawable.threads_chat_input_background` - фон поля ввода сообщения
+#### Message input field
+* `R.color.threads_input_hint` - the color of hint text in the input field
+* `R.color.threads_input_background` - the background color of the input field
+* `R.color.threads_input_text` - the text color of the input field
+* `R.drawable.threads_ic_attachment_button` - attachment icon
+* `R.drawable.threads_ic_send_button` - the icon of sending messages
+* `R.string.threads_input_hint` - a hint in the input filed
+* `R.dimen.threads_input_height` – the height of the input field
+* `R.drawable.threads_chat_input_background` - the background of the input field
 
-#### Пуш нотификации
-* `R.drawable.default_push_icon` - дефолтная иконка в пуш-сообщении. В случае если сообщение не содержит изображения собеседника - это будет большая иконка, в случае если сообщение его содержит - маленькая круглая иконка в нижнем правом углу аватара собеседника
-* `R.string.threads_push_title` - текст заголовка пуш сообщений
-* `R.color.threads_push_background` - цвет подложки под иконкой в уведомлении в шторке (пуш-сообщения)
-* `R.color.nougat_push_accent` - цвет заголовка и иконки в заголовке в пуш сообщения для android N
-* `R.color.threads_quick_reply_message_background` - цвет фона входящего сообщения в быстром ответе, по умолчанию = `R.color.threads_chat_incoming_message_bubble`
-* `R.color.threads_quick_reply_message_text_color` - цвет текста входящего сообщения в быстром ответе , по умолчанию = `R.color.threads_incoming_message_text` 
+#### Push-notifications
+* `R.drawable.default_push_icon` - the default button of a push notification. If a message does not contain the avatar of the party, the icon will be large. Otherwise the icon will be small and the avatar will be in the right bottom corner
+* `R.string.threads_push_title` - the title of a push notification 
+* `R.color.threads_push_background` - – the color of the background of the notification icon in the notification bar
+* `R.color.nougat_push_accent` - the color of a title and icon of a push-notification (android N)
+* `R.color.threads_quick_reply_message_background` - the color of background of a “quick answer” incoming message, by default `R.color.threads_chat_incoming_message_bubble`
+* `R.color.threads_quick_reply_message_text_color` - the color of text of a “quick answer” incoming message, by default `R.color.threads_incoming_message_text` 
 
-#### Запрос на досрочное завершение чата
-* `R.string.threads_request_to_resolve_thread` - основной текст, который выводится при отображении запроса на досрочное завершение чата
-* `R.string.threads_request_to_resolve_thread_close` - текст на кнопке согласия с досрочным завершением чата (завершить консультацию)
-* `R.string.threads_request_to_resolve_thread_open` - текст на кнопке отказа от досрочного завершения чата (продолжить консультацию)
+#### Chat closing request
+* `R.string.threads_request_to_resolve_thread` - the main text shown when the chat closing request is received
+* `R.string.threads_request_to_resolve_thread_close` - the text of the button accepting the chat closing (chat is closed)
+* `R.string.threads_request_to_resolve_thread_open` - the text of the button refusing the chat closing (chat is continued)
 
-#### Опросы
-* `R.drawable.threads_binary_survey_like_unselected` - Иконка бинарного опроса для положительного не выбранного ответа
-* `R.drawable.threads_binary_survey_like_selected` - Иконка бинарного опроса для положительного выбранного ответа
-* `R.drawable.threads_binary_survey_dislike_unselected` - Иконка бинарного опроса для отрицательного не выбранного ответа
-* `R.drawable.threads_binary_survey_dislike_selected` - Иконка бинарного опроса для отрицательного выбранного ответа
-* `R.drawable.threads_options_survey_unselected` - Иконка небинарного опроса для невыбранного ответа (напр, пустая звездочка)
-* `R.drawable.threads_options_survey_selected` - Иконка небинарного опроса для выбранного ответа (напр, звездочка с заливкой)
-* `R.color.threads_survey_selected_icon_tint` - Цветовой фильтр на иконку выбранного ответа (касается и бинарного и не бинарного опросов)
-* `R.color.threads_survey_unselected_icon_tint` - Цветовой фильтр на иконку невыбранного ответа (касается и бинарного и не бинарного опросов)
-* `R.color.threads_survey_choices_text` - Цвет текста ответов на опрос досрочного завершения
+#### Surveys
+* `R.drawable.threads_binary_survey_like_unselected` - the icon of an unselected positive answer in a binary survey
+* `R.drawable.threads_binary_survey_like_selected` - the icon of a selected positive answer in a binary survey
+* `R.drawable.threads_binary_survey_dislike_unselected` - the icon of an unselected negative answer in a binary survey
+* `R.drawable.threads_binary_survey_dislike_selected` - the icon of a selected negative answer in a binary survey
+* `R.drawable.threads_options_survey_unselected` – the icon of an unselected answer in a non-binary survey (e.g. blank star)
+* `R.drawable.threads_options_survey_selected` - the icon of a selected answer in a non-binary survey (e.g. colored star)
+* `R.color.threads_survey_selected_icon_tint` – the color filter of selected answer icons (both binary and non-binary surveys)
+* `R.color.threads_survey_unselected_icon_tint` -- the color filter of unselected answer icons (both binary and non-binary surveys)
+* `R.color.threads_survey_choices_text` - the color of text of an answer to early chat closure
 
-#### Сообщения о расписании (доступность чата)
-* `R.drawable.threads_schedule_icon` - иконка сообщения о расписании
-* `R.color.threads_schedule_text` - цвет текста в сообщении о расписании
+#### Message about chat working hours
+* `R.drawable.threads_schedule_icon` - the icon of message about working hours
+* `R.color.threads_schedule_text` - the color of message about working hours
