@@ -27,7 +27,7 @@ Set up a listener to subscribe to the change of the unread messages:
     ChatController.UnreadMessagesCountListener unreadMessagesCountListener = new ChatController.UnreadMessagesCountListener() {
         @Override
         public void onUnreadMessagesCountChanged(int count) {
-            // Отобразить количество в UI
+            // Display the number in UI
         }
     };
     ChatController.setUnreadMessagesCountListener(l);
