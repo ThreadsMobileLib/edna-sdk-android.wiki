@@ -3,7 +3,7 @@
 
 * `static getBuilder(@NonNull Context ctx, @NonNull String clientId)` -  create chat style builder and configure main settings, where `clientId` – client identifier (mandatory parameter)
 * `setClientIdSignature(String clientIdSignature)` - authorization signature of `clientId`, should be genrated on your server based on `clientId` using private key RSA, then encrypted in Base64. See Backend manuals for the general scheme of signature processing  
-* `setUserName(String userName)` - user name (can be emnpty)
+* `setUserName(String userName)` - user name (can be empty)
 * `setData(String data)` - app custom data as a json string (can be empty)  
 Data that will be displayed as a information about the client: `name`, `phone`, `email`. Example:  
     ``` 
