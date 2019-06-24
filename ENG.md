@@ -9,7 +9,14 @@ Message types:
     * text;
     * attached image;
     * attached file.
- 
+
+### Table of contents
+* [[Integration]]  
+* [[Behavior and appearance]]  
+* [[Visual layout]]  
+* [[Threads API (eng)]]
+* [[Change log]]
+
 ### Contacts:
 https://threads.im  
 customer@threads.im
