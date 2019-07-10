@@ -34,6 +34,8 @@
 * `static void removeUnreadMessagesCountListener()` - убрать слушателя непрочитанных. Например, для вызова в `onDestroy` у `Activity` или `onDestroyView` у `Fragment`.
 * `static void getUnreadMessagesCount(Context context, ChatController.UnreadMessagesCountListener unreadMessagesCountListener)` - запросить обновление счетчика непрочитанных - результат будет отправлен в слушателя
 
+* `- public static boolean sendMessage(Context context, @Nullable String message, @Nullable File file)` — отправка сообщения от имени клиента (необходимо, чтобы хотя бы один из двух параметров (message или file) был не равен null). Настройки сервера позволяют отправлять файлы размером до 30 мб.
+
 #### Дополнительно
 * Включение дебаг-логирования пуш-библиотеки в AndroidManifest.xml:
   ```
