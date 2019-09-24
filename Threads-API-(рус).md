@@ -24,15 +24,15 @@
 * `setCanShowSpecialistInfo(boolean show)` - можно ли открыть экран с информацией об операторе, по-умолчанию `true`
 
 * Методы настройки внешнего вида различных элементов чата, переопределяют настройки заданные через ресурсы. Актуальные параметры и дефолтные значения смотри в коде
-** `setChatTitleStyle` - заголовок чата
-** `setChatBodyStyle` - тело чата, сообщения
-** `setChatInputStyle` - поле ввода
-** `setPushNotificationStyle` - нотификации
-** `setImagesGalleryStyle` - галерея
-** `setRequestResolveThreadStyle` - опрос досрочного завершения
-** `setSurveyStyle` - опросы
-** `setScheduleMessageStyle` - расписание
-** `setWelcomeScreenStyle` - экран приветствия
+  * `setChatTitleStyle` - заголовок чата
+  * `setChatBodyStyle` - тело чата, сообщения
+  * `setChatInputStyle` - поле ввода
+  * `setPushNotificationStyle` - нотификации
+  * `setImagesGalleryStyle` - галерея
+  * `setRequestResolveThreadStyle` - опрос досрочного завершения
+  * `setSurveyStyle` - опросы
+  * `setScheduleMessageStyle` - расписание
+  * `setWelcomeScreenStyle` - экран приветствия
 
 
 #### Методы `ChatController`
