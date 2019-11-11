@@ -1,0 +1,147 @@
+## ThreadsLib.init(ConfigBuilder configBuilder)
+
+```
+public static final class ConfigBuilder {
+    @NonNull
+    private Context context;
+    @NonNull
+    private PendingIntentCreator pendingIntentCreator = (context1, appMarker) -> {
+        ...
+    };
+    @Nullable
+    private UnreadMessagesCountListener unreadMessagesCountListener = null;
+
+    private boolean isDebugLoggingEnabled = false;
+
+    private int historyLoadingCount = 50;
+
+    public ConfigBuilder(@NonNull Context context) {
+        ...
+    }
+    ...
+}
+```
+
+Обязательный параметр только `context`.
+
+#### Настройка загрузки истории сообщений
+
+`historyLoadingCount` - количество сообщений, загружаемых при запросе истории (по умолчанию - 50)
+
+#### Настройка логирования
+
+`isDebugLoggingEnabled` - писать ли дебаг сообщения в лог (по умолчанию - false)
+
+#### Отслеживание количества непрочитанных сообщений
+
+`unreadMessagesCountListener` - слушатель количества непрочитанных сообщений
+
+Чтобы подписаться на изменение количества непрочитанных сообщений, можно задать слушатель:
+```
+ConfigBuilder.setUnreadMessagesCountListener(new ThreadsLib.UnreadMessagesCountListener() {
+        @Override
+        public void onUnreadMessagesCountChanged(int count) {
+            // Сделать необходимые действия
+        }
+    });
+```
+
+#### Переход по Push-уведомлению и интеграция нескольких чатов в одном приложении
+
+`pendingIntentCreator` - создатель интента-обработчика перехода по пушу
+
+В случае, если пользователь нажал на пуш уведомление библиотеки в области системных уведомлений, будет открыт основной экран библиотеки - ChatActivity.
+Чтобы изменить данное поведение, можно настроить создание собственного PendingIntent.
+
+Для этого воспользуйтесь методом `ConfigBuilder.setPendingIntentCreator(ThreadsLib.PendingIntentCreator pendingIntentCreator)` в application вашего приложения.
+
+```
+ConfigBuilder.setPendingIntentCreator(new ThreadsLib.PendingIntentCreator() {
+            @Override
+            public PendingIntent createPendingIntent(Context context, String appMarker) {
+                if (!TextUtils.isEmpty(appMarker)) {
+                    //Start the appropriate chat according to appMarker
+                }
+            });
+```
+Для интеграции нескольких чатов в одном приложении - в метод `createPendingIntent` добавлен appMarker, по которому  можно определять какой чат нужно открыть.
+
+Для реализации мультичата нужно задавать `clientId` и `appMarker` перед открытием соответсвующего чата.
+Например для запуска чата 1:
+```
+ThreadsLib.initUser(
+    new UserInfo(clientId1)
+        .setAppMarker(appMarker1)
+)
+//Configure design & behavior for chat 1
+```
+Для запуска чата 2:
+```
+ThreadsLib.initUser(
+    new UserInfo(clientId2)
+        .setAppMarker(appMarker2)
+)
+//Configure design & behavior for chat 2
+```
+**Важно:** `clientId1` и `clientid2` должны быть различными. На данный момент из коробки не поддерживается мультичат с одним и тем же `clientId`. Но реализация мультичата с одним клиентом при этом возможна - для этого свяжитесь с вашим менеджером подключения.  
+
+## ThreadsLib.initUser(UserInfo userInfo)
+
+```
+  public static final class UserInfo {
+        @NonNull
+        private String clientId;
+        @Nullable
+        private String clientIdSignature;
+        @Nullable
+        private String userName;
+        @Nullable
+        private String data;
+        @Nullable
+        private String appMarker;
+        /**
+         * true if client id is encrypted
+         */
+        private boolean clientIdEncrypted = false;
+
+        public UserInfo(@NonNull String clientId) {
+        ...
+        }
+        ...
+    }
+```
+Обязательный параметр только clientId.
+* `clientId` - уникальный идентификатор клиента, обязательный параметр.
+* `clientIdSignature` - авторизационная подпись clientId, должна генерироваться на вашем сервере на основе clientId с помощью приватного ключа RSA, затем зашифрована в Base64. По общей схеме работы с подписью см. документацию по бэкенду  
+* `userName` - имя клиента (может быть пустым)
+* `data` - кастомные данные приложения, в виде json строки (может быть пустым)  
+Параметры которые будут отображены в общей информации о клиенте: `name`, `phone`, `email`. Пример:  
+``` 
+{
+  "name": "Name Surname",
+  "phone": "+7-999-999-99-99",
+  "email": "e@mail.com",
+  "customField":"customValue"
+}
+```
+* `appMarker` - идентификатор приложения. Threads поддерживает подключение нескольких приложений к одному серверу (подробнее см [[Настройка поведения и внешнего вида]]). Для этого нужно настроить идентификатор на сервере и в приложениях. В качестве `appMarker` может быть любая уникальная строка. `appMarker` должен быть одинаковым у соответствующих Android и iOS приложений.
+* `clientIdEncrypted` - данный параметр должен быть true, если `clientId` передается в зашифрованном виде.
+
+## ThreadsLib.applyChatStyle(ChatStyle chatStyle)
+
+Необходимо использовать для кастомизации внешнего вида чата.
+
+## ThreadsLib.logoutClient(@NonNull final String clientId)
+
+Необходимо использовать для логаута юзера.
+* `clientId` - уникальный идентификатор клиента
+
+## ThreadsLib.reloadHistory()
+
+Необходимо использовать принудительной загрузки истории чата.
+
+## ThreadsLib.sendMessage(@Nullable String message, @Nullable File file)
+
+Необходимо использовать отправки произвольного сообщения от лица клиента (необходимо, чтобы хотя бы один из двух параметров (message или file) был не равен null). Настройки сервера позволяют отправлять файлы размером до 30 мб.
+* `message` - текст сообщения
+* `file` - файл
