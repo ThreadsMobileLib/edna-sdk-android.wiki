@@ -138,7 +138,7 @@ ThreadsLib.initUser(
 
 ## ThreadsLib.reloadHistory()
 
-Необходимо использовать принудительной загрузки истории чата.
+Необходимо использовать для принудительной загрузки истории чата.
 
 ## ThreadsLib.sendMessage(@Nullable String message, @Nullable File file)
 
