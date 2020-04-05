@@ -27,26 +27,21 @@ dataBinding {
 <meta-data  
     android:name="im.threads.getServerUrl"  
     android:value="YOUR_DATASTORE_URL" />  
-```
-Параметр `YOUR_DATASTORE_URL` будет выдан вам при подключении.
-```
+
 <meta-data
     android:name="im.threads.threadsGateUrl"
     android:value="YOUR_GATE_URL"/>
-```
-Параметр `YOUR_GATE_URL` будет выдан вам при подключении.
-```
+
 <meta-data
     android:name="im.threads.threadsGateProviderUid"
     android:value="YOUR_PROVIDER_UID"/>
-```
-Параметр `YOUR_PROVIDER_UID` будет выдан вам при подключении.
-```
+
 <meta-data
     android:name="im.threads.threadsTransportType"
     tools:replace="android:value"
     android:value="TREADS_GATE"/>
 ```
+Параметры `YOUR_DATASTORE_URL`, `YOUR_GATE_URL`, `YOUR_PROVIDER_UID` будет выдан вам при подключении.
 
 ### Push уведомления
 Если в вашем приложении есть функционал пушей, то необходимо унаследовать обработчик пушей от `im.threads.push.ThreadsPushFcmIntentService` 
