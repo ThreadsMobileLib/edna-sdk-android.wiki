@@ -14,7 +14,7 @@ dataBinding {
 }
 ``` 
 
-#### Настройка manifest
+## Настройка manifest
 
 1. Разрешения:
 
@@ -43,7 +43,7 @@ dataBinding {
 ```
 Параметры `YOUR_DATASTORE_URL`, `YOUR_GATE_URL`, `YOUR_PROVIDER_UID` будет выдан вам при подключении.
 
-### Push уведомления
+## Push уведомления
 Если в вашем приложении есть функционал пушей, то необходимо унаследовать обработчик пушей от `im.threads.push.ThreadsPushFcmIntentService` 
 ```
 public class CustomPushService extends ThreadsPushFcmIntentService {
