@@ -39,7 +39,7 @@ dataBinding {
 <meta-data
     android:name="im.threads.threadsTransportType"
     tools:replace="android:value"
-    android:value="TREADS_GATE"/>
+    android:value="THREADS_GATE"/>
 ```
 Параметры `YOUR_DATASTORE_URL`, `YOUR_GATE_URL`, `YOUR_PROVIDER_UID` будет выдан вам при подключении.
 
