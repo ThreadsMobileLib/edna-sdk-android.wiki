@@ -1,4 +1,4 @@
-### Threads Android SDK
+### edna Android SDK
 
 Документация на русском: [[РУС]]  
 English docs:  [[ENG]]  
