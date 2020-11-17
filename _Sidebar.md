@@ -19,7 +19,7 @@
 ### [[Version 2.x.y]]
 #### [[Integration]]  
 #### [[Behavior and appearance]]  
-#### [[Threads API (eng)]]
+#### [[edna Android API (eng)]]
 
 ### [[Visual layout]]
 ### [[Change log]]
