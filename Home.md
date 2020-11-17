@@ -4,4 +4,4 @@
 English docs:  [[ENG]]  
 
 https://threads.im  
-customer@threads.im
+support@edna.ru
