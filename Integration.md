@@ -1,6 +1,6 @@
 
 ## Linking the library MFMSPushLite
-The framework Threads-Android is based on the library MFMSPushLite responsible for the reception of the push-notifications. To enable the chat add dependencies:
+The framework edna Android is based on the library MFMSPushLite responsible for the reception of the push-notifications. To enable the chat add dependencies:
 
 ```
 allprojects {
@@ -71,9 +71,9 @@ Parameters `YOUR_PROVIDER_UID`, `YOUR_DATASTORE_URL` will be provided to your up
 To initialize the library you need to call the method `PushController.getInstance(this).init().` It is better to do so during app launch.
 
 The full documentation of the push library: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
-See the code of the test project for better description of formats of parameters and files. Contact customer@threads.im if you have any questions.
+See the code of the test project for better description of formats of parameters and files. Contact support@edna.ru if you have any questions.
 
-## Linking the library Threads
+## Linking the library edna Android
 The library is provided as an aar file. The easiest way to include it into the project is to use the tools of Android Studio for importing aar module and configure the library dependency of the main project by adding the library to `build.gradle` :
 ```
 implementation project(':threads')
@@ -155,7 +155,7 @@ Further configuration of the library is made via builder:
 
 Chat appearance is set either by redefining library resource or via (the latter if preferable)  
 Behavior is configured via`ChatStyleBuilder`  
-The full list of settings: [[Behavior and appearance]] и [[Threads API (eng)]]  
+The full list of settings: [[Behavior and appearance]] и [[edna Android API (eng)]]  
 See example in the `ChatBuilderHelper` in the demo app
 
 
@@ -178,7 +178,7 @@ To log out the current client use the method:
 
 ### Connecting several applications to one server
 
-Threads supports the connection of several applications to one server. To do so you need to configure the parameter `appMarker` on the server and applications. In the Android application: 
+edna Android supports the connection of several applications to one server. To do so you need to configure the parameter `appMarker` on the server and applications. In the Android application: 
 ```
 chatStyleBuilder.setAppMarker(appMarker);
 ```
