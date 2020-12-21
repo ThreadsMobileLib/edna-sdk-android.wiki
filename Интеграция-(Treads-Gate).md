@@ -16,8 +16,21 @@ allprojects {
 В build.gradle основого модуля
 
 ```
+dependencies {
     releaseImplementation "im.threads:threads-release:3.3.0"
     debugImplementation "im.threads:threads-debug:3.3.0"
+    ...
+}
+```
+
+Для корректной работы библиотеки также необходимо включить databinding:
+```
+android {
+    ...
+    buildFeatures {
+        dataBinding true
+    }
+}
 ```
 
 #### Настройка manifest
