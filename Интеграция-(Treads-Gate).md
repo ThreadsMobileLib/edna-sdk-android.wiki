@@ -27,8 +27,8 @@ dependencies {
 ```
 android {
     ...
-    buildFeatures {
-        dataBinding true
+    dataBinding {
+        enabled = true
     }
 }
 ```
