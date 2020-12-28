@@ -88,14 +88,6 @@ public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 }
 
 ```
-
-#### Дополнительно
-* Включение дебаг-логирования пуш-библиотеки:
-```
-<meta-data   
-    android:name="com.pushserver.android.logs"   
-    android:value="true" />    
-```
 ## Инициализация
 
 1) В Application.onCreate() инициализировать библиотеку ThreadsLib.init(ConfigBuilder configBuilder)
