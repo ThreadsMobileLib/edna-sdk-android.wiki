@@ -115,23 +115,20 @@ public static final class ConfigBuilder {
 ```
 Обязательный параметр только `context`.
 
-2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfo userInfo)`
+2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
-    public static final class UserInfo {
+    public static final class UserInfoBuilder {
         @NonNull
-        private String clientId;
+        String clientId;
         @Nullable
-        private String clientIdSignature;
+        String clientData = null;
         @Nullable
-        private String userName;
+        String clientIdSignature = null;
         @Nullable
-        private String data;
+        String userName = null;
         @Nullable
-        private String appMarker;
-        /**
-         * true if client id is encrypted
-         */
-        private boolean clientIdEncrypted = false;
+        String appMarker = null;
+        boolean clientIdEncrypted = false;
 
         public UserInfo(@NonNull String clientId) {
         ...
@@ -144,19 +141,21 @@ public static final class ConfigBuilder {
 ## Отображение чата
 
 1) Отобразить чат можно двумя способами:
-* В активности - `startActivity(new Intent(this, ChatActivity.class))`
+* В активити - `startActivity(new Intent(this, ChatActivity.class))`
 * Во фрагменте
   * Создать `ChatFragment.newInstance()` и показать в нужном вам контейнере
-  * Передавать нажатия кнопки "назад" и проверять нужно ли закрыть чат:
+  * Для того, чтобы передать событие "нажатие кнопки Назад", можно использовать метод `ChatFragment.onBackPressed()`, который возвращает false, если ChatFragment обработал/поглотил событие, или true иначе (в данном случае, нужна обработка со стороны приложения (например, закрыть фрагмент с чатом)).
+Пример кода в Activity, которая содержит ChatFragment:
 ```
+    @Override
     public void onBackPressed() {
         boolean needsCloseChat = chatFragment.onBackPressed();
         if (needsCloseChat) {
-            //hide chatfragment
+            //hide chatFragment
         }
     }
 ```
 
-2) Для кастомизации внешнего вида чата необходимо использовать ThreadsLib.applyChatStyle(ChatStyle chatStyle). Можно также переопределять ресурсы библиотеки, но `ChatStyle` приоритетнее.
+2) Для кастомизации внешнего вида чата необходимо использовать ThreadsLib.applyChatStyle(ChatStyle chatStyle). Можно также переопределять ресурсы библиотеки. При этом нужно учесть, что заданные стили в `ChatStyle` приоритетнее.
 Полный список настроек: [[Настройка поведения и внешнего вида]] и [[edna Android API (рус)]]  
 Пример см в `ChatStyleBuilderHelper` в демо-приложении
