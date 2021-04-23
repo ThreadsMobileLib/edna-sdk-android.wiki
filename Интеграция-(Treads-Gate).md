@@ -8,7 +8,7 @@ allprojects {
     repositories {
         google()
         jcenter()
-        maven {url 'https://maven-pub.edna.ru/repository/maven-public/' }
+        maven { url 'https://maven-pub.edna.ru/repository/maven-public/' }
     }
 }
 ```
