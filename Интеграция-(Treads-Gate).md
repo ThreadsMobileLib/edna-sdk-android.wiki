@@ -1,4 +1,4 @@
-## Подключение библиотеки edna Android
+## Подключение библиотеки edna Chat Center Android
 Для работы чата необходимо добавить зависимости
 
 В корневой build.gradle
@@ -8,7 +8,7 @@ allprojects {
     repositories {
         google()
         jcenter()
-        maven {url 'https://maven-pub.mfms.ru/repository/maven-public/' }
+        maven {url 'https://maven-pub.edna.ru/repository/maven-public/' }
     }
 }
 ```
