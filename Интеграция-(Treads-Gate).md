@@ -71,7 +71,9 @@ android {
 #### Подключение пушей 
 Добавьте Firebase в проект https://firebase.google.com/docs/android/setup
 
-Для обработки входящих пушей необходимо отнаследоваться от ThreadsPushFcmIntentService и прописать его в манифесте
+В Threads Gate в таблицу applications должны добавить ваше приложение. 
+
+Высока вероятность, что ваше приложение уже передаёт пользователю пуш-уведомления через Firebase. Для обработки входящих пушей необходимо создать наследника класса `ThreadsPushFcmIntentService` (не забудьте прописать свой сервис в манифесте). `ThreadsPushFcmIntentService` (является наследником `FirebaseMessagingService` и получает события com.google.firebase.MESSAGING_EVENT) сохраняет firebase-токен в SharedPreferences библиотеки, чтобы передать его при необходимости в соответствующий транспорт (в нашем случае при регистрации в Threads Gate). Threads Gate будет присылать firebase-уведомления, если у клиента нет активного сокет-соединения (оно существует только пока пользователь видит экран чата).
 ```
 public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 
