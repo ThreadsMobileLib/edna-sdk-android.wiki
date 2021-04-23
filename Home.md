@@ -1,7 +1,7 @@
-### edna Android SDK
+### edna Chat Center Android SDK
 
-Документация на русском: [[РУС]]  
-English docs:  [[ENG]]  
+Документация на русском: [[РУС]]
+English docs:  [[ENG]]
 
-https://threads.im  
+https://edna.io/products-chat-center/
 support@edna.ru
