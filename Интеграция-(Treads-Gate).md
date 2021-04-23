@@ -17,8 +17,9 @@ allprojects {
 
 ```
 dependencies {
-    releaseImplementation "im.threads:threads-release:3.3.0"
-    debugImplementation "im.threads:threads-debug:3.3.0"
+    releaseImplementation 'im.threads:threads-release:3.7.0'
+    debugImplementation 'im.threads:threads-debug:3.7.0'
+    implementation 'com.mfms.android:push-lite-release:2.8.7'
     ...
 }
 ```
@@ -57,7 +58,7 @@ android {
 * im.threads.getServerUrl - путь до сервера с историей (будет выдан вам при подключении)
 * im.threads.threadsGateUrl - путь до сервера Threads gate (будет выдан вам при подключении)
 * im.threads.threadsGateProviderUid - идентификатор приложения в Threads gate (будет выдан вам при подключении)
-* im.threads.threadsTransportType - тип транспорта.
+* im.threads.threadsTransportType - тип транспорта (THREADS_GATE|MFMS_PUSH)
  
 Пример:
 ```
@@ -68,7 +69,7 @@ android {
 ```
 
 #### Подключение пушей 
-Добавьте google-services.json в проект
+Добавьте Firebase в проект https://firebase.google.com/docs/android/setup
 
 Для обработки входящих пушей необходимо отнаследоваться от ThreadsPushFcmIntentService и прописать его в манифесте
 ```
