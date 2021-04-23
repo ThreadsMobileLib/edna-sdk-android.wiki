@@ -33,7 +33,7 @@ android {
 }
 ```
 
-#### Настройка manifest
+#### Настройка AndroidManifest
 
 Добавьте в манифест следующие meta-data:
 
