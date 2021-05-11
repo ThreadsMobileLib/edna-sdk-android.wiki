@@ -88,7 +88,7 @@ ThreadsLib.initUser(
 ## ThreadsLib.initUser(UserInfoBuilderuserInfo)
 
 ```
-  public static final class UserInfoBuilder{
+  public final class UserInfoBuilder {
         @NonNull
         String clientId;
         @Nullable
