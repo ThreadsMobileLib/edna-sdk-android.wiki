@@ -70,7 +70,7 @@ ConfigBuilder.setPendingIntentCreator(new ThreadsLib.PendingIntentCreator() {
 Например для запуска чата 1:
 ```
 ThreadsLib.initUser(
-    new UserInfo(clientId1)
+    new UserInfoBuilder(clientId1)
         .setAppMarker(appMarker1)
 )
 //Configure design & behavior for chat 1
@@ -78,33 +78,37 @@ ThreadsLib.initUser(
 Для запуска чата 2:
 ```
 ThreadsLib.initUser(
-    new UserInfo(clientId2)
+    new UserInfoBuilder(clientId2)
         .setAppMarker(appMarker2)
 )
 //Configure design & behavior for chat 2
 ```
 **Важно:** `clientId1` и `clientid2` должны быть различными. На данный момент из коробки не поддерживается мультичат с одним и тем же `clientId`. Но реализация мультичата с одним клиентом при этом возможна - для этого свяжитесь с вашим менеджером подключения.  
 
-## ThreadsLib.initUser(UserInfo userInfo)
+## ThreadsLib.initUser(UserInfoBuilderuserInfo)
 
 ```
-  public static final class UserInfo {
+  public static final class UserInfoBuilder{
         @NonNull
-        private String clientId;
+        String clientId;
         @Nullable
-        private String clientIdSignature;
+        String authToken;
         @Nullable
-        private String userName;
+        String authSchema;
         @Nullable
-        private String data;
+        String clientIdSignature;
         @Nullable
-        private String appMarker;
+        String userName;
+        @Nullable
+        String data;
+        @Nullable
+        String appMarker;
         /**
          * true if client id is encrypted
          */
-        private boolean clientIdEncrypted = false;
+        boolean clientIdEncrypted = false;
 
-        public UserInfo(@NonNull String clientId) {
+        public UserInfoBuilder(@NonNull String clientId) {
         ...
         }
         ...
@@ -112,6 +116,8 @@ ThreadsLib.initUser(
 ```
 Обязательный параметр только clientId.
 * `clientId` - уникальный идентификатор клиента, обязательный параметр.
+* `authToken` - строка, которая будет передаваться в http-заголовке Authorization.
+* `authSchema` - строка, которая будет передаваться в http-заголовке X-Auth-Schema
 * `clientIdSignature` - авторизационная подпись clientId, должна генерироваться на вашем сервере на основе clientId с помощью приватного ключа RSA, затем зашифрована в Base64. По общей схеме работы с подписью см. документацию по бэкенду  
 * `userName` - имя клиента (может быть пустым)
 * `data` - кастомные данные приложения, в виде json строки (может быть пустым)  
