@@ -216,7 +216,7 @@ public static final class ConfigBuilder {
          */
         boolean clientIdEncrypted = false;
 
-        public UserInfo(@NonNull String clientId) {
+        public UserInfoBuilder(@NonNull String clientId) {
         ...
         }
         ...
