@@ -25,12 +25,15 @@ implementation 'com.mfms.android:push-lite-release:2.8.7'
     debugImplementation "im.threads:threads-debug:3.7.2"
 ```
 
-Для работы библиотеки требуется добавить dataBinding в `build.gradle`:
+Для корректной работы библиотеки также необходимо включить databinding:
 ```
-dataBinding {
-    enabled = true
+android {
+    ...
+    dataBinding {
+        enabled = true
+    }
 }
-``` 
+```
 
 #### Добавление google-services.json
 
