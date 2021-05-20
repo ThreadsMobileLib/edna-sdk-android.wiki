@@ -132,7 +132,7 @@ public static final class ConfigBuilder {
         String appMarker = null;
         boolean clientIdEncrypted = false;
 
-        public UserInfo(@NonNull String clientId) {
+        public UserInfoBuilder(@NonNull String clientId) {
         ...
         }
         ...
