@@ -144,6 +144,9 @@ protected boolean saveMessages(List<PushMessage> list);
 Для корректной работы чата нужно не забыть вызвать ```super.saveMessages(list);```
 Родительский метод анализируют сигнатуру пришедших пуш-уведомлений и обрабатывает только те, в которых есть атрибут origin со значением "threads"
 
+Полная документаци PushLib Lite: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
+Подробнее форматы параметров и файлов вы можете посмотреть в коде тестового проекта. При возникновении вопросов обращайтесь на support@edna.ru
+
 #### Совместная работа с Firebase
 Унаследовать сервис:
 ```
@@ -197,9 +200,6 @@ public static final class ConfigBuilder {
 ```
 Обязательный параметр только `context`.
 Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
-
-Полная документаци пуш-библиотеки: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
-Подробнее форматы параметров и файлов вы можете посмотреть в коде тестового проекта. При возникновении вопросов обращайтесь на support@edna.ru
 
 2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
