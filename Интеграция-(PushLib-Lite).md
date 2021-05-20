@@ -193,7 +193,7 @@ public static final class ConfigBuilder {
 }
 ```
 Обязательный параметр только `context`.
-Подробную информацию о параметрах данного класса см [[Настройка поведения и внешнего вида]]
+Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
 
 Полная документаци пуш-библиотеки: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
 Подробнее форматы параметров и файлов вы можете посмотреть в коде тестового проекта. При возникновении вопросов обращайтесь на support@edna.ru
@@ -223,6 +223,7 @@ public static final class ConfigBuilder {
     }
 ```
 Обязательный параметр только `clientId`.
+Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
 
 ## Отображение чата
 
