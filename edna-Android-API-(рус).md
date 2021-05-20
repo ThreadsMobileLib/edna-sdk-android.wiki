@@ -139,7 +139,7 @@ ThreadsLib.initUser(
 
 ## ThreadsLib.logoutClient(@NonNull final String clientId)
 
-Необходимо использовать для логаута юзера.
+Необходимо использовать для логаута юзера (бэкенд перестаёт пытаться доставить сообщения для данного пользователя на устройство)
 * `clientId` - уникальный идентификатор клиента
 
 ## ThreadsLib.reloadHistory()
