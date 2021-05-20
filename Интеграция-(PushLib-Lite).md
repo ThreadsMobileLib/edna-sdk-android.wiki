@@ -13,16 +13,16 @@ allprojects {
 ```
 
 ## Подключение библиотеки PushLib Lite
-Фреймворк edna Chat Center Android работает на основе библиотеки PushLib Lite, которая отвечает за прием пуш-уведомлений. Для работы чата необходимо добавить зависимости:
+Так как в качестве транспорта используется библиотека edna Push, в build.gradle модуля app необходимо добавить зависимость:
 ```
 implementation 'com.mfms.android:push-lite-release:2.8.7'
 ```
 
-## Подключение библиотеки edna Android
+## Подключение библиотеки edna Chat Center
 Для работы чата необходимо добавить зависимости:
 ```
-    releaseImplementation "im.threads:threads-release:3.3.0"
-    debugImplementation "im.threads:threads-debug:3.3.0"
+    releaseImplementation "im.threads:threads-release:3.7.2"
+    debugImplementation "im.threads:threads-debug:3.7.2"
 ```
 
 Для работы библиотеки требуется добавить dataBinding в `build.gradle`:
