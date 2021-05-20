@@ -13,7 +13,7 @@ allprojects {
 ```
 
 ## Подключение библиотеки PushLib Lite
-Так как в качестве транспорта используется библиотека edna Push, в build.gradle модуля app необходимо добавить зависимость:
+Так как в качестве транспорта используется библиотека edna PushLib Lite, в build.gradle модуля app необходимо добавить зависимость:
 ```
 implementation 'com.mfms.android:push-lite-release:2.8.7'
 ```
