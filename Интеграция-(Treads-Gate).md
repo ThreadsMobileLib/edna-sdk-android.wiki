@@ -131,6 +131,9 @@ public static final class ConfigBuilder {
         String userName = null;
         @Nullable
         String appMarker = null;
+        /**
+         * true if client id is encrypted
+         */
         boolean clientIdEncrypted = false;
 
         public UserInfoBuilder(@NonNull String clientId) {
