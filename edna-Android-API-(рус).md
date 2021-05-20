@@ -135,7 +135,7 @@ ThreadsLib.initUser(
 
 ## ThreadsLib.applyChatStyle(ChatStyle chatStyle)
 
-Необходимо использовать для кастомизации внешнего вида чата.
+Необходимо использовать для кастомизации внешнего вида чата. Подробнее см [[Настройка поведения и внешнего вида]]
 
 ## ThreadsLib.logoutClient(@NonNull final String clientId)
 
