@@ -84,6 +84,7 @@ b) если используется кастомный обработчик (о
     </intent-filter>
 </receiver>
 ```
+`CustomPushBroadcastReceiver` должен наследоваться от `ThreadsPushBroadcastReceiver`.
 
 3. Обработка длинных edna-пушей
 
