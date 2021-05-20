@@ -145,7 +145,7 @@ protected boolean saveMessages(List<PushMessage> list);
 Родительский метод анализируют сигнатуру пришедших пуш-уведомлений и обрабатывает только те, в которых есть атрибут origin со значением "threads"
 
 Полная документаци PushLib Lite: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
-Подробнее форматы параметров и файлов вы можете посмотреть в коде тестового проекта. При возникновении вопросов обращайтесь на support@edna.ru
+Подробнее форматы параметров и файлов вы можете посмотреть в коде демо-приложения. При возникновении вопросов обращайтесь на support@edna.ru
 
 #### Совместная работа с Firebase
 Унаследовать сервис:
