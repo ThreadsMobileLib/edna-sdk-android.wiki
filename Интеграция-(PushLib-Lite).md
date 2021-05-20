@@ -207,13 +207,13 @@ public static final class ConfigBuilder {
         @NonNull
         String clientId;
         @Nullable
-        String clientIdSignature;
+        String clientData = null;
         @Nullable
-        String userName;
+        String clientIdSignature = null;
         @Nullable
-        String data;
+        String userName = null;
         @Nullable
-        String appMarker;
+        String appMarker = null;
         /**
          * true if client id is encrypted
          */
