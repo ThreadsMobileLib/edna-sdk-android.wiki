@@ -104,6 +104,7 @@ b) если используется кастомный обработчик (о
     android:name="com.pushserver.android.service"
     android:value="im.threads.android.services.CustomPushServerIntentService" />
 ```
+`CustomPushServerIntentService` должен наследоваться от `ThreadsPushServerIntentService`
 
 4. Мета информация:
 
@@ -140,7 +141,7 @@ protected boolean saveMessages(List<PushMessage> list);
 Для корректной работы чата нужно не забыть вызвать ```super.saveMessages(list);```
 Родительский метод анализируют сигнатуру пришедших пуш-уведомлений и обрабатывает только те, в которых есть атрибут origin со значением "threads"
 
-#### Альтернативный вариант если вы используете Firebase
+#### Совместная работа с Firebase
 Унаследовать сервис:
 ```
 public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
@@ -197,23 +198,23 @@ public static final class ConfigBuilder {
 Полная документаци пуш-библиотеки: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
 Подробнее форматы параметров и файлов вы можете посмотреть в коде тестового проекта. При возникновении вопросов обращайтесь на support@edna.ru
 
-2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfo userInfo)`
+2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
-    public static final class UserInfo {
+    public static final class UserInfoBuilder {
         @NonNull
-        private String clientId;
+        String clientId;
         @Nullable
-        private String clientIdSignature;
+        String clientIdSignature;
         @Nullable
-        private String userName;
+        String userName;
         @Nullable
-        private String data;
+        String data;
         @Nullable
-        private String appMarker;
+        String appMarker;
         /**
          * true if client id is encrypted
          */
-        private boolean clientIdEncrypted = false;
+        boolean clientIdEncrypted = false;
 
         public UserInfo(@NonNull String clientId) {
         ...
@@ -226,7 +227,7 @@ public static final class ConfigBuilder {
 ## Отображение чата
 
 1) Отобразить чат можно двумя способами:
-* В активности - `startActivity(new Intent(this, ChatActivity.class))`
+* В активити - `startActivity(new Intent(this, ChatActivity.class))`
 * Во фрагменте
   * Создать `ChatFragment.newInstance()` и показать в нужном вам контейнере
   * Передавать нажатия кнопки "назад" и проверять нужно ли закрыть чат:
