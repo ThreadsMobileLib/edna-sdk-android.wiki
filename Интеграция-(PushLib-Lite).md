@@ -1,8 +1,7 @@
 **Начиная с версии 3.3.0 прекращена поддержка android support библиотек**
 
-## Подключение библиотеки PushLib Lite
-Фреймворк edna Chat Center Android работает на основе библиотеки PushLib Lite, которая отвечает за прием пуш-уведомлений. Для работы чата необходимо добавить зависимости:
-
+## Подключение необходимых репозиториев
+Для сборки приложения с библиотекой edna Chat Center вам понадобится добавить в корневой build.gradle следуюшие репозитории:
 ```
 allprojects {
     repositories {
@@ -12,27 +11,20 @@ allprojects {
     }
 }
 ```
+
+## Подключение библиотеки PushLib Lite
+Фреймворк edna Chat Center Android работает на основе библиотеки PushLib Lite, которая отвечает за прием пуш-уведомлений. Для работы чата необходимо добавить зависимости:
 ```
 implementation 'com.mfms.android:push-lite-release:2.8.7'
 ```
 
 ## Подключение библиотеки edna Android
 Для работы чата необходимо добавить зависимости:
-
-```
-allprojects {
-    repositories {
-        google()
-        jcenter()
-        maven {url 'https://maven-pub.edna.ru/repository/maven-public/' }
-    }
-}
-```
-
 ```
     releaseImplementation "im.threads:threads-release:3.3.0"
     debugImplementation "im.threads:threads-debug:3.3.0"
 ```
+
 Для работы библиотеки требуется добавить dataBinding в `build.gradle`:
 ```
 dataBinding {
@@ -44,7 +36,7 @@ dataBinding {
 
 Возможны два варианта:
 
-* Используя ваш аккаунт Firebase - cформируйте `google-services.json`. Для регистрации в системе сообщите ваш `project_number` и `API_KEY` из консоли Firebase (не из google-services.json).
+* Используя ваш аккаунт Firebase - cформируйте `google-services.json`. Для регистрации в системе сообщите ваш `Project number` и `Server key` из консоли Firebase (Project settings -> Cloud Messaging).
 * Используя наш аккаунт Firebase - сообщите `applicationId` вашего приложения, мы пришлем `google-services.json`. 
 
 `google-services.json` необходимо добавить к проекту рядом с `AndroidManifest.xml`
