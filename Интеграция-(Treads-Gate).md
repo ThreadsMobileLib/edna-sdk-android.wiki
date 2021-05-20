@@ -116,6 +116,7 @@ public static final class ConfigBuilder {
 }
 ```
 Обязательный параметр только `context`.
+Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
 
 2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
@@ -139,6 +140,7 @@ public static final class ConfigBuilder {
     }
 ```
 Обязательный параметр только `clientId`.
+Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
 
 ## Отображение чата
 
