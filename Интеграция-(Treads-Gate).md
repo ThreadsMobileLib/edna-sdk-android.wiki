@@ -17,8 +17,8 @@ allprojects {
 
 ```
 dependencies {
-    releaseImplementation 'im.threads:threads-release:3.7.0'
-    debugImplementation 'im.threads:threads-debug:3.7.0'
+    releaseImplementation 'im.threads:threads-release:3.7.2'
+    debugImplementation 'im.threads:threads-debug:3.7.2'
     implementation 'com.mfms.android:push-lite-release:2.8.7'
     ...
 }
