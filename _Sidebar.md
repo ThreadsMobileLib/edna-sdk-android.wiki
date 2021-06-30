@@ -9,7 +9,6 @@
 #### [[Интеграция 3.0.0-3.2.0]]
 #### [[Миграция с версии 2.48.8 на 3.x.y]]  
 
-### [[Version 3.3.0 onwards]]
 ### [[Версия 2.x.y]]
 #### [[Интеграция 2.x.y]]
 #### [[Настройка поведения и внешнего вида 2.x.y]]
@@ -19,6 +18,7 @@
 ### [История изменений](https://github.com/ThreadsMobileLib/edna-sdk-android/releases)
 
 ## [[ENG]]
+### [[Version 3.3.0 onwards]]
 ### [[Version 2.x.y]]
 #### [[Integration]]  
 #### [[Behavior and appearance]]  
