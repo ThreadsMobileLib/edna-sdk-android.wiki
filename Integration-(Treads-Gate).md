@@ -72,7 +72,7 @@ In order for push notification to work you need to add Firebase to your project 
 
 You also need to make sure that your application was added to applications table in Threads Gate database.
 
-It is very likely that your application already uses Firebase. In order to handle push notifications inherit your service from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process in Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is available only when ChatFragment is in started state).
+It is very likely that your application already uses Firebase. In order to handle push notifications, your Service should inherit from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process on Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is available only when ChatFragment is in a started state).
 Example:
 ```
 public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
@@ -93,7 +93,7 @@ public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 ```
 ## Library initialization
 
-1) In order to initialize edna Chat Center you need to call `ThreadsLib.init(ConfigBuilder configBuilder)` in `Application.onCreate()`.
+1) In order to initialize edna Chat Center Android SDK you need to call `ThreadsLib.init(ConfigBuilder configBuilder)` in your `Application.onCreate()` method.
 ```
 public static final class ConfigBuilder {
     @NonNull
@@ -116,7 +116,7 @@ public static final class ConfigBuilder {
 }
 ```
 Only `context` is required.
-More information about `ConfigBuilder` is available at [[edna Android API (eng)]]
+More information about `ConfigBuilder` is available at [[edna Chat Center Android API (eng)]]
 
 2) You also need to provide user data using `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
@@ -164,5 +164,5 @@ Example:
 ```
 
 2) In order to customize chat appearance you might want to use ThreadsLib.applyChatStyle(ChatStyle chatStyle). You can also override library resources. But keep in mind that `ChatStyle` has higher priority.
-More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chan Center Android API (eng)]]  
+More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chat Center Android API (eng)]]  
 You can also take a look at `ChatStyleBuilderHelper` available in demo
