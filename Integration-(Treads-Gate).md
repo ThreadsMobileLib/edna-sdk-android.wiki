@@ -67,12 +67,13 @@ Example:
 <string name="transport_type" translatable="false">THREADS_GATE</string>
 ```
 
-#### Подключение пушей 
-Добавьте Firebase в проект https://firebase.google.com/docs/android/setup
+#### Push notifications
+You need to add Firebase to your project https://firebase.google.com/docs/android/setup
 
-В Threads Gate в таблицу applications должны добавить ваше приложение. 
+Your application needs to be added to Threads Gate database applications table.
 
-Высока вероятность, что ваше приложение уже передаёт пользователю пуш-уведомления через Firebase. Для обработки входящих пушей необходимо создать наследника класса `ThreadsPushFcmIntentService` (не забудьте прописать свой сервис в манифесте). `ThreadsPushFcmIntentService` (является наследником `FirebaseMessagingService` и получает события com.google.firebase.MESSAGING_EVENT) сохраняет firebase-токен в SharedPreferences библиотеки, чтобы передать его при необходимости в соответствующий транспорт (в нашем случае при регистрации в Threads Gate). Threads Gate будет присылать firebase-уведомления, если у клиента нет активного сокет-соединения (оно существует только пока пользователь видит экран чата).
+It is very likely that your application already uses Firebase. In order to handle push notifications inherit your service from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process in Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is available only when ChatFragment is in started state).
+Example:
 ```
 public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 
@@ -90,9 +91,9 @@ public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 }
 
 ```
-## Инициализация
+## Library initialization
 
-1) В Application.onCreate() инициализировать библиотеку ThreadsLib.init(ConfigBuilder configBuilder)
+1) In order to initialize edna Chat Center you need to call `ThreadsLib.init(ConfigBuilder configBuilder)` in `Application.onCreate()`.
 ```
 public static final class ConfigBuilder {
     @NonNull
@@ -114,10 +115,10 @@ public static final class ConfigBuilder {
     ...
 }
 ```
-Обязательный параметр только `context`.
-Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
+Only `context` is required.
+More information about `ConfigBuilder` is available at [[edna Android API (eng)]]
 
-2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
+2) You also need to provide user data using `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
     public static final class UserInfoBuilder {
         @NonNull
@@ -141,27 +142,27 @@ public static final class ConfigBuilder {
         ...
     }
 ```
-Обязательный параметр только `clientId`.
-Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
+Only `clientId` is required.
+More information about `UserInfoBuilder` is available at [[edna Chat Center Android API (eng)]]
 
-## Отображение чата
+## Showing chat
 
-1) Отобразить чат можно двумя способами:
-* В активити - `startActivity(new Intent(this, ChatActivity.class))`
-* Во фрагменте
-  * Создать `ChatFragment.newInstance()` и показать в нужном вам контейнере
-  * Для того, чтобы передать событие "нажатие кнопки Назад", можно использовать метод `ChatFragment.onBackPressed()`, который возвращает false, если ChatFragment обработал/поглотил событие, или true иначе (в данном случае, нужна обработка со стороны приложения (например, закрыть фрагмент с чатом)).
-Пример кода в Activity, которая содержит ChatFragment:
+1) You can show chat by using Activity or Fragment:
+* Activity - `startActivity(new Intent(this, ChatActivity.class))`
+* Fragment
+  * You need to create fragment `ChatFragment.newInstance()` and add it to your container
+  * In order to notify ChatFragment about Back button being pressed you can use `ChatFragment.onBackPressed()`. This method returns false if ChatFragment consumed the event otherwise it returns true (in this case app need to process the event itself (for example, by removing ChatFragment or finishing the activity)).
+Example:
 ```
     @Override
     public void onBackPressed() {
-        boolean needsCloseChat = chatFragment.onBackPressed();
-        if (needsCloseChat) {
-            //hide chatFragment
+        boolean needToCloseChat = chatFragment.onBackPressed();
+        if (needToCloseChat) {
+            //remove chatFragment or finish
         }
     }
 ```
 
-2) Для кастомизации внешнего вида чата необходимо использовать ThreadsLib.applyChatStyle(ChatStyle chatStyle). Можно также переопределять ресурсы библиотеки. При этом нужно учесть, что заданные стили в `ChatStyle` приоритетнее.
-Полный список настроек: [[Настройка поведения и внешнего вида]] и [[edna Android API (рус)]]  
-Пример см в `ChatStyleBuilderHelper` в демо-приложении
+2) In order to customize chat appearance you might want to use ThreadsLib.applyChatStyle(ChatStyle chatStyle). You can also override library resources. But keep in mind that `ChatStyle` has higher priority.
+More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chan Center Android API (eng)]]  
+You can also take a look at `ChatStyleBuilderHelper` available in demo
