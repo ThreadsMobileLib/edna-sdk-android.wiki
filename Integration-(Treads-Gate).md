@@ -59,7 +59,7 @@ You need to add these meta-data elements to AndroidManifest:
 * im.threads.threadsGateProviderUid - application id in Threads Gate database (will be provided by our team)
 * im.threads.threadsTransportType - transport type (THREADS_GATE|MFMS_PUSH)
  
-Example:
+For example:
 ```
 <string name="datastore_url" translatable="false">https://polarbearstore.threads.im/</string>
 <string name="threadsGateUrl" translatable="false">https://polarbear.threads.im/socket</string>
@@ -68,7 +68,7 @@ Example:
 ```
 
 #### Push notifications
-You need to add Firebase to your project https://firebase.google.com/docs/android/setup
+In order for push notification to work you need to add Firebase to your project https://firebase.google.com/docs/android/setup
 
 Your application needs to be added to Threads Gate database applications table.
 
