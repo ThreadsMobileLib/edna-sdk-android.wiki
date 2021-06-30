@@ -165,6 +165,6 @@ For example:
     }
 ```
 
-2) In order to customize chat appearance you might want to use ThreadsLib.applyChatStyle(ChatStyle chatStyle). As an alternative you can also override library resources. But keep in mind that `ChatStyle` has higher priority.
-More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chat Center Android API (eng)]]  
+2) In order to customize chat appearance you might want to use ThreadsLib.applyChatStyle(ChatStyle chatStyle). As an alternative you can also override library resources. But keep in mind that `ChatStyle` has higher priority. 
 You can also take a look at `ChatStyleBuilderHelper` available in demo
+More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chat Center Android API (eng)]]  
