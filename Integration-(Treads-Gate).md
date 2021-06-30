@@ -12,7 +12,7 @@ allprojects {
 }
 ```
 
-You need to add dependencies in your app module build.gradle:
+You need to add dependencies to your app module build.gradle:
 
 ```
 dependencies {
