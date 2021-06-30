@@ -152,7 +152,7 @@ More information about `UserInfoBuilder` is available at [[edna Chat Center Andr
 * Activity - `startActivity(new Intent(this, ChatActivity.class))`
 * Fragment
   * Create fragment with `ChatFragment.newInstance()` method and add it to your container
-  * In order to notify ChatFragment about Back button being pressed you can use `ChatFragment.onBackPressed()`. This method returns false if ChatFragment consumed the event otherwise it returns true (in this case app need to process the event itself (for example, by removing ChatFragment or finishing the activity)).
+  * In order to notify ChatFragment about Back button being pressed you can use `ChatFragment.onBackPressed()`. This method returns false if ChatFragment consumed the event otherwise it returns true (in this case your app needs to process the event (for example, by removing ChatFragment or finishing the activity)).
 Example:
 ```
     @Override
