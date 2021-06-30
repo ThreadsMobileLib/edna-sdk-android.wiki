@@ -151,7 +151,7 @@ More information about `UserInfoBuilder` is available at [[edna Chat Center Andr
 1) You can show chat by using Activity or Fragment:
 * Activity - `startActivity(new Intent(this, ChatActivity.class))`
 * Fragment
-  * You need to create fragment `ChatFragment.newInstance()` and add it to your container
+  * Create fragment with `ChatFragment.newInstance()` method and add it to your container
   * In order to notify ChatFragment about Back button being pressed you can use `ChatFragment.onBackPressed()`. This method returns false if ChatFragment consumed the event otherwise it returns true (in this case app need to process the event itself (for example, by removing ChatFragment or finishing the activity)).
 Example:
 ```
