@@ -35,7 +35,7 @@ android {
 
 #### AndroidManifest changes
 
-You need to add these meta-data to AndroidManifest:
+You need to add these meta-data elements to AndroidManifest:
 
         <meta-data
             android:name="im.threads.getServerUrl"
