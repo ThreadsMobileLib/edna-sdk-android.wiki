@@ -19,8 +19,8 @@
 
 ## [[ENG]]
 ### [[Version 3.3.0 onwards]]
-### [[Version 2.x.y]]
 #### [[Integration (Treads Gate)]]
+### [[Version 2.x.y]]
 #### [[Integration]]
 #### [[Behavior and appearance]]  
 #### [[edna Android API (eng)]]
