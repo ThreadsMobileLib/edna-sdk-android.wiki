@@ -16,8 +16,8 @@ You need to add dependencies to your app module build.gradle:
 
 ```
 dependencies {
-    releaseImplementation 'im.threads:threads-release:3.7.2'
-    debugImplementation 'im.threads:threads-debug:3.7.2'
+    releaseImplementation 'im.threads:threads-release:3.8.0'
+    debugImplementation 'im.threads:threads-debug:3.8.0'
     implementation 'com.mfms.android:push-lite-release:2.8.7'
     ...
 }
