@@ -72,7 +72,7 @@ In order for push notification to work you need to add Firebase to your project 
 
 You also need to make sure that your application was added to applications table in Threads Gate database.
 
-It is very likely that your application already uses Firebase. In order to handle push notifications, your Service should inherit from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process on Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is available only when ChatFragment is in a started state).
+It is very likely that your application already uses Firebase. In order to handle push notifications, your Service should inherit from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process on Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is only available when ChatFragment is in a started state).
 
 Inherited service example:
 ```
