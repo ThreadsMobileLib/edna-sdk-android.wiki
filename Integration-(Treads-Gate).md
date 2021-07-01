@@ -1,4 +1,4 @@
-## Getting started with edna Chat Center Android SDK
+## Required repositories
 
 You need to add edna maven repository to your project root build.gradle:
 
