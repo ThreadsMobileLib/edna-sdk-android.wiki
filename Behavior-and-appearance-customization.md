@@ -36,35 +36,35 @@ You can customize fonts using `ChatStyle` methods. path parameter is a path to r
 * `setSystemMessageFont(String path)` - system message font
 
 
-## Настройка ресурсов   
-См. также [[Графическая схема настроек внешнего вида]]
+## Resource customization  
+See also [[Visual layout]]
 
-Список ресурсов:
+Resource list:
 
-### Основной экран чата
+### Main chat screen
 
-#### Приветствие (отображается, пока в чате нет сообщений)
-* `R.drawable.threads_welcome_logo` - приветственое лого
-* `R.string.threads_welcome_screen_title_text` - заголовок приветствия
-* `R.string.threads_welcome_screen_subtitle_text` - текст подзагаловка приветствия
-* `R.color.threads_welcome_screen_title` - цвет заголовка приветствия
-* `R.color.threads_welcome_screen_subtitle` - цвет подзагаловка приветствия
-* `R.dimen.threads_welcome_screen_title` - размер шрифта в заголовке приветствия
-* `R.dimen.threads_welcome_screen_subtitle` - размер шрифта в подзагаловке приветствия
-* `R.dimen.threads_welcome_logo_width` - ресурс для настройки ширины приветственного лого (3.7.2+)
-* `R.dimen.threads_welcome_logo_height` - ресурс для настройки высоты приветственного лого (3.7.2+)
+#### Welcome screen (empty chat history)
+* `R.drawable.threads_welcome_logo` - welcome logo
+* `R.string.threads_welcome_screen_title_text` - welcome screen title
+* `R.string.threads_welcome_screen_subtitle_text` - welcome screen subtitle
+* `R.color.threads_welcome_screen_title` - welcome screen title color
+* `R.color.threads_welcome_screen_subtitle` - welcome screen subtitle color
+* `R.dimen.threads_welcome_screen_title` - welcome screen title text size
+* `R.dimen.threads_welcome_screen_subtitle` - welcome screen subtitle text size
+* `R.dimen.threads_welcome_logo_width` - welcome logo width (3.7.2+)
+* `R.dimen.threads_welcome_logo_height` - welcome logo height (3.7.2+)
 
-#### Заголовок экрана чата (Toolbar)
-* `R.string.threads_contact_center` - текст в тулбаре, когда нет активной беседы или собеседник отключился от неё (умол. "Контакт центр")
-* `R.string.threads_searching_operator` - текст в тулбаре во время поиска оператора (умол. "Поиск оператора...")
-* `R.string.threads_operator_subtitle` - текст в тулбаре после подключения оператора (умол. "Оператор")
-* `R.string.threads_unknown_operator` - текст в тулбаре после подключения оператора, если имя оператора неизвестно (умол. "Неизвестный")
-* `R.color.threads_chat_toolbar` - цвет тулбара на экранах чата, выбора фотографии из галереи, списка вложений и цвет заголовка в диалоге “быстрого ответа”, открываемого из пуш-уведомления
-* `R.color.threads_chat_toolbar_context_menu` - цвет тулбара, когда активны кнопки скопировать/цитировать (3.7.2+)
-* `R.color.threads_chat_toolbar_text` - цвет текстовых лейблов и иконок тулбара на экранах чата, списка вложений, профиля консультанта и цвет текста заголовка в диалоге “быстрого ответа”, открываемого из пуш-уведомления
-* `R.color.threads_chat_status_bar` - цвет статус-бара экранов чата, списка вложений и цвет статус-бара при отображении диалога “быстрого ответа”, открываемого из пуш-уведомления
-* `R.color.threads_chat_toolbar_menu_item` - цвет текста выпадающего меню тулбара (OverflowMenu)
-* `R.color.threads_chat_toolbar_hint` - цвет подсказки в поиске тулбара
+#### Toolbar
+* `R.string.threads_contact_center` - Toolbar title when there is no active thread (default value "Contact center")
+* `R.string.threads_searching_operator` - Toolbar title when consultant search is in progress (default value "Searching operator...")
+* `R.string.threads_unknown_operator` - Toolbar title when consultant joined, if consultant name is unknown (default value "Unknown")
+* `R.string.threads_operator_subtitle` - Toolbar subtitle when consultant joined, if organization unit is unknown or hidden (default value "Operator")
+* `R.color.threads_chat_toolbar` - Toolbar color that is used on Chat screen, Gallery Picker screen, Files and media screen as well as Quick answer dialog header background color (that is shown after push notification tap).
+* `R.color.threads_chat_toolbar_context_menu` - context menu Toolbar color (quote/copy buttons are active) (3.7.2+)
+* `R.color.threads_chat_toolbar_text` - Toolbar text color that is used on Chat screen, Consultant Info screen, Files and Media screen as well as Quick answer dialog header text color (that is shown after push notification tap)
+* `R.color.threads_chat_status_bar` - Status bar color that is used on Chat screen, Files and media screen as well as status bar color when Quick answer dialog is shown
+* `R.color.threads_chat_toolbar_menu_item` - OverflowMenu text color
+* `R.color.threads_chat_toolbar_hint` - Toolbar hint text color
 
 #### Основная область чата
 * `R.color.threads_chat_background` - цвет фона экранов чата, профиля консультанта и диалога “быстрого ответа” (не касается экранов галереи изображений и камеры)
