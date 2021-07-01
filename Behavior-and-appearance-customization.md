@@ -1,15 +1,15 @@
 #### Chat behavior customization
 You can customize chat behavior using `ChatStyle` methods:
-* `showChatBackButton(boolean showBackButton)` - показывать ли кнопку “Назад” в тулбаре, по-умолчанию `false`
-* `setShowConsultSearching(boolean show)` - показывать ли прогресс при поиске оператора, по-умолчанию `false`
-* `setCanShowSpecialistInfo(boolean show)` - можно ли открыть экран с информацией об операторе, по-умолчанию `true`
-* `setUseExternalCameraApp(boolean useExternal)` - использовать ли внешнее приложение-камеру установленное на устройстве (по-умолчанию false)
-* `setScrollChatToEndIfUserTyping(boolean scroll)` -  true - при открытии экранной клавиатуры чат всегда прокручивается к последнему сообщению, false - при открытии клавиатуры пользователь остается на текущей позиции истории чата (она поднимается на высоту клавиатуры), по-умолчанию `false`
-* `setChatSubtitleShowConsultOrgUnit(boolean enabled)` - показывать подразделение агента в подзаголовке тулбара, по-умолчанию выключено
+* `showChatBackButton(boolean showBackButton)` - Toolbar back button visibility, default value `false`
+* `setShowConsultSearching(boolean show)` - consultant searching spinner visibility, default value `false`
+* `setCanShowSpecialistInfo(boolean show)` - consultant avatar is clickable, default value `true`
+* `setUseExternalCameraApp(boolean useExternal)` - navigate user to external Camera app, default value `false`
+* `setScrollChatToEndIfUserTyping(boolean scroll)` - if this flag is set to true chat scrolls to the newest message when keyboard appears; if this flag is set to false chat stays at the current position when keyboard appears, default value `false`
+* `setChatSubtitleShowConsultOrgUnit(boolean enabled)` - show consultant organization unit, default value `false`
 
-* `setSelfieEnabled(boolean enabled)` - включить функционал отправки селфи, по-умолчанию выключено
-* `setIncomingMarkdownConfiguration(MarkdownConfiguration incoming)` - настройка стиля для входящих маркдаун сообщений
-* `setInputEnabledDuringQuickReplies(boolean inputEnabledDuringQuickReplies)` - активно ли поле ввода, когда активен диалог с быстрыми ответами (по-умолчанию false)
+* `setSelfieEnabled(boolean enabled)` - selfie button availability, default value `false`
+* `setIncomingMarkdownConfiguration(MarkdownConfiguration incoming)` - incoming markdown message style configuration
+* `setInputEnabledDuringQuickReplies(boolean inputEnabledDuringQuickReplies)` - input EditText is enabled when quick replies dialog is visible, default value `false`
 
 ## Настройка шрифтов
 Задаются методами `ChatStyle`. Параметр path - путь к нужному шрифту в папке `assets` - например, `“fonts/font_name.ttf”`.
