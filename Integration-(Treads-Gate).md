@@ -1,4 +1,4 @@
-## Required repositories
+## Required dependencies
 
 You need to add edna maven repository to your project root build.gradle:
 
