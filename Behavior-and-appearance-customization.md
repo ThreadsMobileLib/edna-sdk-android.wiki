@@ -11,23 +11,23 @@ You can customize chat behavior using `ChatStyle` methods:
 * `setIncomingMarkdownConfiguration(MarkdownConfiguration incoming)` - incoming markdown message style configuration
 * `setInputEnabledDuringQuickReplies(boolean inputEnabledDuringQuickReplies)` - input EditText is enabled when quick replies dialog is visible, default value `false`
 
-## Настройка шрифтов
-Задаются методами `ChatStyle`. Параметр path - путь к нужному шрифту в папке `assets` - например, `“fonts/font_name.ttf”`.
-* `setDefaultFontBold(String path)` - шрифт Bold для чата в целом
-* `setDefaultFontLight(String path)` - шрифт Light для чата в целом
-* `setDefaultFontRegular(String path)` - шрифт Regular для чата в целом
-* `setToolbarTitleFont(String path)` - шрифт текста в тулбаре для имени оператора или текста “поиск оператора”
-* `setToolbarSubtitleFont(String path)` - шрифт текста в тулбаре для надписи “оператор” под именем оператора
-* `setPlaceholderTitleFont(String path)` - шрифт заголовка текста на экране-заглушке (пустой экран)
-* `setPlaceholderSubtitleFont(String path)` - шрифт подзаголовка на экране-заглушке (пустой экран)
-* `setInputQuotedMessageAuthorFont(String path)` - шрифт имени автора цитируемого сообщения в поле ввода
-* `setInputQuotedMessageFont(String path)` - шрифт текста цитируемого сообщения в поле ввода
-* `setBubbleMessageFont(String path)` - шрифт текста сообщения
-* `setBubbleTimeFont(String path)` - шрифт времени отправки сообщения
-* `setQuoteAuthorFont(String path)` - шрифт имени автора цитируемого сообщения
-* `setQuoteMessageFont(String path)` - шрифт текста цитируемого сообщения
-* `setQuoteTimeFont(String path)` - Шрифт даты цитируемого сообщения
-* `setMessageHeaderFont(String path)` - Шрифт даты отправки сообщений (Отображается не в самом сообщении, а в списке, как разделитель по дням)
+## Font configuration
+You can customize fonts using `ChatStyle` methods. path parameter is a path to required font located in `assets` folder - i.e., `“fonts/font_name.ttf”`.
+* `setDefaultFontBold(String path)` - general chat Bold font 
+* `setDefaultFontLight(String path)` - general chat Light font
+* `setDefaultFontRegular(String path)` - general chat Regular font
+* `setToolbarTitleFont(String path)` - Toolbar title font
+* `setToolbarSubtitleFont(String path)` - Toolbar subtitle font
+* `setPlaceholderTitleFont(String path)` - welcome screen title font (empty chat history)
+* `setPlaceholderSubtitleFont(String path)` -  welcome screen subtitle font (empty chat history)
+* `setInputQuotedMessageAuthorFont(String path)` - quoted message preview author name font
+* `setInputQuotedMessageFont(String path)` - quoted message preview text font
+* `setBubbleMessageFont(String path)` - message text font
+* `setBubbleTimeFont(String path)` - message timestamp font
+* `setQuoteAuthorFont(String path)` - quoted message author name font
+* `setQuoteMessageFont(String path)` - quoted message text font
+* `setQuoteTimeFont(String path)` - quoted message timestamp font
+* `setMessageHeaderFont(String path)` - message date header font ()
 * `setSpecialistConnectTitleFont(String path)` - Шрифт имени оператора в сообщении о его присоединении
 * `setSpecialistConnectSubtitleFont(String path)` - Шрифт сопроводительного текста в сообщении о коннекте оператора
 * `setTypingFont(String path)` - шрифт текста “оператор печатает”
