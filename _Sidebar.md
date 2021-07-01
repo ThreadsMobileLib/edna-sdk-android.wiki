@@ -20,6 +20,7 @@
 ## [[ENG]]
 ### [[Version 3.3.0 onwards]]
 #### [[Integration (Treads Gate)]]
+#### [[Integration (PushLib Lite)]]
 ### [[Version 2.x.y]]
 #### [[Integration]]
 #### [[Behavior and appearance]]  
