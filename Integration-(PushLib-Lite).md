@@ -42,9 +42,9 @@ There are two options available:
 
 You need to put `google-services.json` to your project codebase next to `AndroidManifest.xml`
 
-#### Настройка manifest
+#### AndroidManifest changes
 
-1. Разрешения:
+1. Permissions:
 
 ``` 
 <permission android:name="${applicationId}.permission.pushserver.RECEIVE" 
@@ -53,9 +53,9 @@ You need to put `google-services.json` to your project codebase next to `Android
 <uses-permission android:name="${applicationId}.permission.pushserver.RECEIVE" />
 ```
 
-2. Обработка коротких edna-пушей
+2. Handling short edna push notifications
 
-a) если используется дефолтный обработчик (обработка своих edna-пушей не требуется)
+a) If you don't need custom short edna push notification handling you need to add ThreadsPushBroadcastReceiver to AndroidManifest:
 ```
 <receiver
     android:name="im.threads.push.ThreadsPushBroadcastReceiver"
@@ -70,7 +70,7 @@ a) если используется дефолтный обработчик (о
     </intent-filter>
 </receiver>
 ```
-b) если используется кастомный обработчик (обработка своих edna-пушей требуется) (например, im.threads.android.broadcastReceivers.CustomPushBroadcastReceiver)
+b) If you need custom short edna push notification handling you need to add your own BroadcastReceiver to AndroidManifest: (i.e. `im.threads.android.broadcastReceivers.CustomPushBroadcastReceiver`)
 ```
 <receiver
     android:name="im.threads.android.broadcastReceivers.CustomPushBroadcastReceiver"
@@ -85,17 +85,17 @@ b) если используется кастомный обработчик (о
     </intent-filter>
 </receiver>
 ```
-`CustomPushBroadcastReceiver` должен наследоваться от `ThreadsPushBroadcastReceiver`.
+Your BroadcastReciever should inherit from `ThreadsPushBroadcastReceiver`.
 
-3. Обработка длинных edna-пушей
+3.  Handling long edna push notifications
 
-a) если используется дефолтный обработчик (обработка своих edna-пушей не требуется)
+a) If you don't need custom long edna push notification handling you need to add this meta-data to AndroidManifest:
 ```
 <meta-data
     android:name="com.pushserver.android.service"
     android:value="im.threads.push.ThreadsPushServerIntentService" />
 ```
-b) если используется кастомный обработчик (обработка своих edna-пушей требуется) (например, im.threads.android.services.CustomPushServerIntentService)
+b) If you need custom long edna push notification handling you need to add your own IntentService to AndroidManifest: (i.e. `im.threads.android.services.CustomPushServerIntentService`)
 ```
 <service
     android:name="im.threads.android.services.CustomPushServerIntentService"
@@ -105,76 +105,70 @@ b) если используется кастомный обработчик (о
     android:name="com.pushserver.android.service"
     android:value="im.threads.android.services.CustomPushServerIntentService" />
 ```
-`CustomPushServerIntentService` должен наследоваться от `ThreadsPushServerIntentService`
+Your IntentService should inherit from `ThreadsPushServerIntentService`
 
-4. Мета информация:
+4. Other meta-data:
 
 ```
 <meta-data  
 	android:name="im.threads.getServerUrl"  
 	android:value="YOUR_DATASTORE_URL" />  
 ```
-Параметр `YOUR_DATASTORE_URL` будет выдан вам при подключении.
+`YOUR_DATASTORE_URL` - backend server url (will be provided by our team)
 
-#### Дополнительно
-* Включение дебаг-логирования пуш-библиотеки:
+#### Extra
+* You can enable edna PushLib lite logging using this meta:
 ```
 <meta-data   
     android:name="com.pushserver.android.logs"   
     android:value="true" />    
 ```
 
-## Push-уведомления
+## Push notifications
 
-- для работы с короткими edna-пушами нужно наследоваться от класса ThreadsPushBroadcastReceiver и переопределять метод
+- If you need custom short edna push notification handling you need to add your own BroadcastReceiver that inherits from ThreadsPushBroadcastReceiver. You need to override `onNewPushNotification(...)` method:
 ```
 @Override
 protected void onNewPushNotification(final Context context, final String alert, final Bundle bundle);
 ```
-Для корректной работы чата нужно не забыть вызвать ```super.onNewPushNotification(context, alert, bundle);```
-Родительский метод анализируют сигнатуру пришедших пуш-уведомлений и обрабатывает только те, в которых есть атрибут origin со значением "threads"
+In order for chat to work properly you need to call ```super.onNewPushNotification(context, alert, bundle);```
+Parent class method analyzes push notification structure and only handles one that contain "origin" attribute with value "threads"
 
-- для работы с длинными edna-пушами нужно наследоваться от класса ThreadsPushServerIntentService и переопределять метод
+- If you need custom long edna push notification handling you need to add your own IntentService that inherits from ThreadsPushServerIntentService. You need to override `saveMessages(...)` method:
 ```
 @Override
 protected boolean saveMessages(List<PushMessage> list);
 ```
-Для корректной работы чата нужно не забыть вызвать ```super.saveMessages(list);```
-Родительский метод анализируют сигнатуру пришедших пуш-уведомлений и обрабатывает только те, в которых есть атрибут origin со значением "threads"
+In order for chat to work properly you need to call ```super.saveMessages(list);```
+Parent class method analyzes push notification structure and only handles one that contain "origin" attribute with value "threads"
 
-Полная документаци PushLib Lite: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
-Подробнее форматы параметров и файлов вы можете посмотреть в коде демо-приложения. При возникновении вопросов обращайтесь на support@edna.ru
+Detailed information PushLib Lite: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
+You can also take a look at demo application for more examples. In case you have any questions feel free to reach us on support@edna.ru
 
-#### Совместная работа с Firebase
-Унаследовать сервис:
+#### Firebase
+It is very likely that your application already uses Firebase. In order to handle push notifications, your Service should inherit from `ThreadsPushFcmIntentService` (don't forget to add your Service to AndroidManifest). `ThreadsPushFcmIntentService` inherits from `FirebaseMessagingService` and receives com.google.firebase.MESSAGING_EVENT. It saves firebase token to library's SharedPreferences in order to pass it to transport service when needed (in our case during registration process on Threads Gate). Threads Gate uses firebase notifications to notify user about new messages when there is no available socket connection (it is available only when ChatFragment is in a started state).
+
+Inherited service example:
 ```
 public class CustomPushFcmIntentService extends ThreadsPushFcmIntentService {
 
     @Override
     public void onNewToken(String token) {
         super.onNewToken(token);
-        //ваша обработка получения нового токена
+        ...
     }
 
     @Override
     public void onMessageReceived(RemoteMessage message) {
         super.onMessageReceived(message);
-        //ваша обработка сообщения
+        ...
     }
 }
-```
-Добавить его в AndroidManifest.xml:
-```
-        <service android:name=".push.CustomPushFcmIntentService">
-            <intent-filter>
-                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-            </intent-filter>
-        </service>
-```
 
-## Инициализация
+```
+## Library initialization
 
-1) В Application.onCreate() инициализировать библиотеку ThreadsLib.init(ConfigBuilder configBuilder)
+1) In order to initialize edna Chat Center Android SDK you need to call `ThreadsLib.init(ConfigBuilder configBuilder)` in your `Application.onCreate()` method.
 ```
 public static final class ConfigBuilder {
     @NonNull
@@ -196,10 +190,10 @@ public static final class ConfigBuilder {
     ...
 }
 ```
-Обязательный параметр только `context`.
-Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
+Only `context` is required.
+More information about `ConfigBuilder` is available at [[edna Chat Center Android API (eng)]]
 
-2) Перед работой с чатом нужно инициализировать пользователя `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
+2) You also need to provide user data using `ThreadsLib.initUser(UserInfoBuilder userInfoBuilder)`
 ```
     public static final class UserInfoBuilder {
         @NonNull
@@ -223,27 +217,30 @@ public static final class ConfigBuilder {
         ...
     }
 ```
-Обязательный параметр только `clientId`.
-Подробную информацию о параметрах данного класса см [[edna Android API (рус)]]  
+Only `clientId` is required.
+More information about `UserInfoBuilder` is available at [[edna Chat Center Android API (eng)]]
 
-## Отображение чата
+## Showing chat
 
-1) Отобразить чат можно двумя способами:
-* В активити - `startActivity(new Intent(this, ChatActivity.class))`
-* Во фрагменте
-  * Создать `ChatFragment.newInstance()` и показать в нужном вам контейнере
-  * Для того, чтобы передать событие "нажатие кнопки Назад", можно использовать метод `ChatFragment.onBackPressed()`, который возвращает false, если ChatFragment обработал/поглотил событие, или true иначе (в данном случае, нужна обработка со стороны приложения (например, закрыть фрагмент с чатом)).
-Пример кода в Activity, которая содержит ChatFragment:
+1) You can show chat by using Activity or Fragment:
+* Activity - `startActivity(new Intent(this, ChatActivity.class))`
+* Fragment
+  * Create fragment with `ChatFragment.newInstance()` method and add it to your container
+  * In order to notify ChatFragment about Back button being pressed you can use `ChatFragment.onBackPressed()`. This method returns false if ChatFragment consumed the event otherwise it returns true (in this case your app needs to process the event (for example, by removing ChatFragment or finishing the activity)).
+
+For example:
 ```
     @Override
     public void onBackPressed() {
-        boolean needsCloseChat = chatFragment.onBackPressed();
-        if (needsCloseChat) {
-            //hide chatFragment
+        boolean needToCloseChat = chatFragment.onBackPressed();
+        if (needToCloseChat) {
+            //remove chatFragment or finish
         }
     }
 ```
 
-2) Для кастомизации внешнего вида чата необходимо использовать ThreadsLib.applyChatStyle(ChatStyle chatStyle). Можно также переопределять ресурсы библиотеки. При этом нужно учесть, что заданные стили в `ChatStyle` приоритетнее.
-Полный список настроек: [[Настройка поведения и внешнего вида]] и [[edna Android API (рус)]]  
-Пример см в `ChatStyleBuilderHelper` в демо-приложении
+2) In order to customize chat appearance you might want to use ThreadsLib.applyChatStyle(ChatStyle chatStyle). As an alternative you can also override library resources. But keep in mind that `ChatStyle` has higher priority. 
+
+You can also take a look at `ChatStyleBuilderHelper` available in demo
+
+More information about customization is available at: [[Behavior and appearance customization]] и [[edna Chat Center Android API (eng)]] 
