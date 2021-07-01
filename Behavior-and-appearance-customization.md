@@ -27,13 +27,13 @@ You can customize fonts using `ChatStyle` methods. path parameter is a path to r
 * `setQuoteAuthorFont(String path)` - quoted message author name font
 * `setQuoteMessageFont(String path)` - quoted message text font
 * `setQuoteTimeFont(String path)` - quoted message timestamp font
-* `setMessageHeaderFont(String path)` - message date header font ()
-* `setSpecialistConnectTitleFont(String path)` - Шрифт имени оператора в сообщении о его присоединении
-* `setSpecialistConnectSubtitleFont(String path)` - Шрифт сопроводительного текста в сообщении о коннекте оператора
-* `setTypingFont(String path)` - шрифт текста “оператор печатает”
-* `setScheduleAlertFont(String path)` - шрифт текста в сообщении о недоступности чата
-* `setInputTextFont(String path)` - шрифт текста в поле ввода сообщения
-* `setSystemMessageFont(String path)` - шрифт системных уведомлений
+* `setMessageHeaderFont(String path)` - message date header font (header that separates days in chat history)
+* `setSpecialistConnectTitleFont(String path)` - connection message consultant name font
+* `setSpecialistConnectSubtitleFont(String path)` - connection message text font
+* `setTypingFont(String path)` - consultant typing font
+* `setScheduleAlertFont(String path)` - chat unavailable message font
+* `setInputTextFont(String path)` - input EditText font
+* `setSystemMessageFont(String path)` - system message font
 
 
 ## Настройка ресурсов   
