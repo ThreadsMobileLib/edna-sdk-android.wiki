@@ -1,5 +1,6 @@
-## Подключение необходимых репозиториев
+## Подключение необходимых зависимостей
 Для сборки приложения с библиотекой edna Chat Center Android вам понадобится добавить в корневой build.gradle следуюшие репозитории:
+
 ```
 allprojects {
     repositories {
@@ -10,17 +11,15 @@ allprojects {
 }
 ```
 
-## Подключение библиотеки PushLib Lite
-Так как в качестве транспорта используется библиотека edna PushLib Lite, в build.gradle модуля app необходимо добавить зависимость:
-```
-implementation 'com.mfms.android:push-lite-release:2.8.7'
-```
+В build.gradle основого модуля
 
-## Подключение библиотеки edna Chat Center
-Для работы чата необходимо добавить зависимости:
 ```
-    releaseImplementation "im.threads:threads-release:3.7.2"
-    debugImplementation "im.threads:threads-debug:3.7.2"
+dependencies {
+    releaseImplementation 'im.threads:threads-release:3.8.0'
+    debugImplementation 'im.threads:threads-debug:3.8.0'
+    implementation 'com.mfms.android:push-lite-release:2.8.7'
+    ...
+}
 ```
 
 Для корректной работы библиотеки также необходимо включить databinding:
