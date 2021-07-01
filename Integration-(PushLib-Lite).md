@@ -132,7 +132,7 @@ Your IntentService should inherit from `ThreadsPushServerIntentService`
 protected void onNewPushNotification(final Context context, final String alert, final Bundle bundle);
 ```
 In order for chat to work properly you need to call ```super.onNewPushNotification(context, alert, bundle);```
-Parent class method analyzes push notification structure and only handles one that contain "origin" attribute with value "threads"
+Parent class method analyzes push notification structure and only handles one that contains "origin" attribute with value "threads"
 
 - If you need custom long edna push notification handling you need to add your own IntentService that inherits from ThreadsPushServerIntentService. You need to override `saveMessages(...)` method:
 ```
@@ -140,7 +140,7 @@ Parent class method analyzes push notification structure and only handles one th
 protected boolean saveMessages(List<PushMessage> list);
 ```
 In order for chat to work properly you need to call ```super.saveMessages(list);```
-Parent class method analyzes push notification structure and only handles one that contain "origin" attribute with value "threads"
+Parent class method analyzes push notification structure and only handles one that contains "origin" attribute with value "threads"
 
 Detailed information PushLib Lite: [MFMSPushLite.pdf](https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/push-lib/MFMSPushLite.pdf)  
 You can also take a look at demo application for more examples. In case you have any questions feel free to reach us on support@edna.ru
