@@ -10,7 +10,7 @@ Library support two transport types:
 * [[Integration (Treads Gate)]]
 * [[Integration (PushLib Lite)]]
 * [[Behavior and appearance customization]]
-* [[edna Chan Center Android API (eng)]]
+* [[edna Chat Center Android API (eng)]]
 
 ### Contact us:
 https://edna.io/products-chat-center/  
