@@ -29,4 +29,4 @@
 #### [[edna Android API (eng)]]
 
 ### [[Visual layout]]
-### [[Change log]]
+### [Change log](https://github.com/ThreadsMobileLib/edna-sdk-android/releases)
