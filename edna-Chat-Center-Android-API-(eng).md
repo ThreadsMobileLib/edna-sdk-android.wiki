@@ -60,27 +60,7 @@ ConfigBuilder.setPendingIntentCreator(new ThreadsLib.PendingIntentCreator() {
                     //Start the appropriate chat according to appMarker
                 }
             });
-```
-Для интеграции нескольких чатов в одном приложении - в метод `createPendingIntent` добавлен appMarker, по которому  можно определять какой чат нужно открыть.
-
-Для реализации мультичата нужно задавать `clientId` и `appMarker` перед открытием соответсвующего чата.
-Например для запуска чата 1:
-```
-ThreadsLib.initUser(
-    new UserInfoBuilder(clientId1)
-        .setAppMarker(appMarker1)
-)
-//Configure design & behavior for chat 1
-```
-Для запуска чата 2:
-```
-ThreadsLib.initUser(
-    new UserInfoBuilder(clientId2)
-        .setAppMarker(appMarker2)
-)
-//Configure design & behavior for chat 2
-```
-**Важно:** `clientId1` и `clientid2` должны быть различными. На данный момент из коробки не поддерживается мультичат с одним и тем же `clientId`. Но реализация мультичата с одним клиентом при этом возможна - для этого свяжитесь с вашим менеджером подключения.  
+```  
 
 ## ThreadsLib.initUser(UserInfoBuilderuserInfo)
 
@@ -111,14 +91,14 @@ ThreadsLib.initUser(
         ...
     }
 ```
-Обязательный параметр только clientId.
-* `clientId` - уникальный идентификатор клиента, обязательный параметр.
-* `authToken` - строка, которая будет передаваться в http-заголовке Authorization.
-* `authSchema` - строка, которая будет передаваться в http-заголовке X-Auth-Schema
-* `clientIdSignature` - авторизационная подпись clientId, должна генерироваться на вашем сервере на основе clientId с помощью приватного ключа RSA, затем зашифрована в Base64. По общей схеме работы с подписью см. документацию по бэкенду  
-* `userName` - имя клиента (может быть пустым)
-* `data` - кастомные данные приложения, в виде json строки (может быть пустым)  
-Параметры которые будут отображены в общей информации о клиенте: `name`, `phone`, `email`. Пример:  
+Only `clientId` is required.
+* `clientId` - unique client identifier
+* `authToken` - http Authorization header
+* `authSchema` - http X-Auth-Schema header
+* `clientIdSignature` - clientId authorization signature (signed and Base64-encoded clientId). Refer to backend docs for more information.
+* `userName` - user name (can be empty)
+* `data` - json-string that can be used to pass any extra data (can be empty)
+For example:  
 ``` 
 {
   "name": "Name Surname",
@@ -127,7 +107,7 @@ ThreadsLib.initUser(
   "customField":"customValue"
 }
 ```
-* `appMarker` - идентификатор приложения. edna Android поддерживает подключение нескольких приложений к одному серверу (подробнее см [[Настройка поведения и внешнего вида]]). Для этого нужно настроить идентификатор на сервере и в приложениях. В качестве `appMarker` может быть любая уникальная строка. `appMarker` должен быть одинаковым у соответствующих Android и iOS приложений.
+* `appMarker` - application unique id. edna Chat Center Android SDK поддерживает подключение нескольких приложений к одному серверу (подробнее см [[Настройка поведения и внешнего вида]]). Для этого нужно настроить идентификатор на сервере и в приложениях. В качестве `appMarker` может быть любая уникальная строка. `appMarker` должен быть одинаковым у соответствующих Android и iOS приложений.
 * `clientIdEncrypted` - данный параметр должен быть true, если `clientId` передается в зашифрованном виде.
 
 ## ThreadsLib.applyChatStyle(ChatStyle chatStyle)
