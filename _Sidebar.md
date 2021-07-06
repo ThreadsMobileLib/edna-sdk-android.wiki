@@ -21,6 +21,7 @@
 ### [[Version 3.3.0 onwards]]
 #### [[Integration (Treads Gate)]]
 #### [[Integration (PushLib Lite)]]
+#### [[Behavior and appearance customization]]
 ### [[Version 2.x.y]]
 #### [[Integration]]
 #### [[Behavior and appearance]]  
