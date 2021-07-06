@@ -66,7 +66,7 @@ Resource list:
 * `R.color.threads_chat_toolbar_menu_item` - OverflowMenu text color
 * `R.color.threads_chat_toolbar_hint` - Toolbar hint text color
 
-#### Chat
+#### Chat screen
 * `R.color.threads_chat_background` - background color that is used on Chat screen, Consultant Info screen as well as Quick answer dialog background color (doesn't affect Gallery and Camera screens)
 * `R.color.threads_chat_highlighting` - message highlight color
 * `R.color.threads_chat_incoming_message_bubble` - incoming message bubble color. Also affects outgoing message file icon color
@@ -74,30 +74,30 @@ Resource list:
 * `R.drawable.thread_incoming_bubble` - incoming message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_incoming_bubble.9.png]])
 * `R.drawable.thread_outgoing_bubble` - outgoing message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_outgoing_bubble.9.png]])
 * `R.color.threads_chat_icons_tint` - chat icon color (also affects file icon color on File and Media screen)
-* `R.color.threads_chat_connection_message` - цвет текста сообщений о тайпинге оператора, запроса на завершение треда, непрочитанных сообщениях; цвет подзаголовка даты на экранах чата и списка вложений 
-* `R.color.threads_chat_system_message` - цвет текста опросов о качестве обслуживания
-* `R.color.threads_icon_and_separators_color` - цвет разделителей запросов на завершение треда и опросов о качестве обслуживания
-* `R.drawable.threads_operator_avatar_placeholder` - аватар оператора, у которого нет аватара (или в случае ошибки его получения с сервера)
-* `R.dimen.threads_operator_photo_size` - размер аватара оператора для обычных сообщений (по умол. 40dp). Чтобы не показывать аватар - укажите здесь размер 0. Отдельного параметра "не показывать аватар" нет.
-* `R.dimen.threads_system_operator_photo_size` - размер аватара оператора для сообщений о том, что оператор пишет сообщение (по умол. 40dp).  Чтобы не показывать аватар - укажите здесь размер 0. Отдельного параметра "не показывать аватар" нет.
-* `R.drawable.threads_image_placeholder` - изображение-заглушка для изображений, которые не удалось загрузить
-* `R.array.threads_swipe_refresh_colors` - цвета прогресс-анимации SwipeRefreshLayout (3.7.2+)
+* `R.color.threads_chat_connection_message` - affects consultant typing text color, thread resolution request text color, unread messages text color, date header text color (Chat screen and File and Media screen)  
+* `R.color.threads_chat_system_message` - survey text color
+* `R.color.threads_icon_and_separators_color` - affects survey divider and thread resolution request divider colors
+* `R.drawable.threads_operator_avatar_placeholder` - avatar placeholder (used when consultant doesn't have avatar or SDK failed to download avatar)
+* `R.dimen.threads_operator_photo_size` - consultant message avatar size (default value 40dp). You can set value to 0 if you want to hide avatar. There is no additional param to control avatar visibility.
+* `R.dimen.threads_system_operator_photo_size` - consultant typing message avatar size (default value 40dp). You can set value to 0 if you want to hide avatar. There is no additional param to control avatar visibility.
+* `R.drawable.threads_image_placeholder` - image placeholder (used when SDK failed to download image)
+* `R.array.threads_swipe_refresh_colors` - SwipeRefreshLayout progress indicator colors (3.7.2+)
 
-#### Статусы доставки сообщений
-* `R.color.threads_incoming_message_text` - цвет шрифта входящих сообщений
-* `R.color.threads_outgoing_message_text` - цвет шрифта исходящих сообщений
-* `R.color.threads_operator_message_timestamp` - цвет времени сообщений оператора
-* `R.color.threads_user_message_timestamp` - цвет времени сообщений клиента
-* `R.color.threads_outgoing_message_time` - цвет времени в исходящих сообщениях с изображением
-* `R.color.threads_outgoing_time_underlay` - цвет подложки под временем в исходящих сообщениях с изображением
-* `R.color.threads_incoming_message_time` - цвет времени во входящих сообщениях с изображением
-* `R.color.threads_incoming_time_underlay` - цвет подложки под временем во входящих сообщениях с изображением
-* `R.color.threads_outgoing_message_sent_icon` - цвет иконки статуса "Отправлено" (галочка) на сообщении клиента
-* `R.color.threads_outgoing_message_received_icon` - цвет иконки статуса "Прочитано" (двойная галочка) на сообщении клиента
-* `R.color.threads_outgoing_message_not_send_icon` - цвет иконки статуса "Не отправлено" на сообщении клиента
-* `R.color.threads_outgoing_message_image_sent_icon` - цвет иконки статуса "Отправлено" (галочка) на сообщении с изображением
-* `R.color.threads_outgoing_message_image_received_icon` - цвет иконки статуса "Прочитано" (двойная галочка) на сообщении с изображением
-* `R.color.threads_outgoing_message_image_not_send_icon` - цвет иконки статуса "Не отправлено" на сообщении  с изображением
+#### Message body
+* `R.color.threads_incoming_message_text` - incoming message text color
+* `R.color.threads_outgoing_message_text` - outgoing message text color
+* `R.color.threads_operator_message_timestamp` - incoming message timestamp text color
+* `R.color.threads_user_message_timestamp` - outgoing message timestamp text color
+* `R.color.threads_outgoing_message_time` - outgoing image message timestamp text color
+* `R.color.threads_outgoing_time_underlay` - outgoing image message timestamp background color
+* `R.color.threads_incoming_message_time` - incoming image message timestamp text color
+* `R.color.threads_incoming_time_underlay` - incoming image message timestamp background color
+* `R.color.threads_outgoing_message_sent_icon` - outgoing message status "Sent"(check mark) icon color
+* `R.color.threads_outgoing_message_received_icon` - outgoing message status "Read"(double check mark) icon color
+* `R.color.threads_outgoing_message_not_send_icon` - outgoing message status "Not sent" icon color
+* `R.color.threads_outgoing_message_image_sent_icon` - outgoing image message status "Sent"(check mark) icon color
+* `R.color.threads_outgoing_message_image_received_icon` - outgoing image message status "Read"(double check mark) icon color
+* `R.color.threads_outgoing_message_image_not_send_icon` - outgoing image message status "Not sent" icon color
 * `R.drawable.threads_message_sent` - иконка статуса "Отправлено" (галочка) на сообщении клиента
 * `R.drawable.threads_message_received` - иконка статуса "Прочитано" (двойная галочка) на сообщении клиента
 * `R.drawable.threads_message_waiting` - иконка статуса "Не отправлено" на сообщении клиента
