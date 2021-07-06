@@ -107,8 +107,8 @@ For example:
   "customField":"customValue"
 }
 ```
-* `appMarker` - application unique id. edna Chat Center Android SDK поддерживает подключение нескольких приложений к одному серверу (подробнее см [[Настройка поведения и внешнего вида]]). Для этого нужно настроить идентификатор на сервере и в приложениях. В качестве `appMarker` может быть любая уникальная строка. `appMarker` должен быть одинаковым у соответствующих Android и iOS приложений.
-* `clientIdEncrypted` - данный параметр должен быть true, если `clientId` передается в зашифрованном виде.
+* `appMarker` - application unique id. edna Chat Center backend can work with multiple Android apps. You need to configure `appMarker` in mobile applications and backend. Any unique string can be used as `appMarker`. Android and iOS apps should use the same `appMarker`. For more information refer to [[Behavior and appearance]]
+* `clientIdEncrypted` - should be true, if `clientId` is encrypted.
 
 ## ThreadsLib.applyChatStyle(ChatStyle chatStyle)
 
