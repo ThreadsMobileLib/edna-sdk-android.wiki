@@ -155,7 +155,7 @@ Further configuration of the library is made via builder:
 
 Chat appearance is set either by redefining library resource or via (the latter if preferable)  
 Behavior is configured via`ChatStyleBuilder`  
-The full list of settings: [[Behavior and appearance]] и [[edna Android API (eng)]]  
+The full list of settings: [[Behavior and appearance 2.x.y]] и [[edna Android API (eng) 2.x.y]]  
 See example in the `ChatBuilderHelper` in the demo app
 
 
