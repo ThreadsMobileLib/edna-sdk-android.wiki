@@ -120,28 +120,28 @@ Resource list:
 * `R.dimen.threads_attachments_author_text_size` - sender name text size
 * `R.dimen.threads_attachments_date_text_size` - date text size
 
-#### Кнопка прокрутки чата к последнему сообщению и индикатор непрочитанных сообщений
-* `R.drawable.threads_scroll_down_btn_back` - ресурс был удалён (нужно использовать новые ресуры threads_scroll_down_*) (удалён в 3.7.2)
+#### Scroll down button (navigates user to the most recent messages) and unread message counter badge
+* `R.drawable.threads_scroll_down_btn_back` - resource was removed (was replaced with threads_scroll_down_* resources) (removed in 3.7.2)
 
-* `R.drawable.threads_scroll_down_icon` - ресурс для настройки иконки кнопки "вернуться к концу переписки" (3.7.2+)
-* `R.drawable.threads_scroll_down_background` - ресурс для настройки бэкграунда кнопки "вернуться к концу переписки" (3.7.2+)
-* `R.dimen.threads_scroll_down_button_width` - ресурс для настройки ширины кнопки "вернуться к концу переписки" (3.7.2+)
-* `R.dimen.threads_scroll_down_button_height` - ресурс для настройки высоты кнопки "вернуться к концу переписки" (3.7.2+)
-* `R.dimen.threads_scroll_down_button_margin` - ресурс для настройки отступа от края кнопки "вернуться к концу переписки" (3.7.2+)
-* `R.dimen.threads_scroll_down_button_elevation` - ресурс для настройки elevation кнопки "вернуться к концу переписки" (3.7.2+)
+* `R.drawable.threads_scroll_down_icon` - scroll down button icon (3.7.2+)
+* `R.drawable.threads_scroll_down_background` - scroll down button background (3.7.2+)
+* `R.dimen.threads_scroll_down_button_width` - scroll down button width (3.7.2+)
+* `R.dimen.threads_scroll_down_button_height` - scroll down button height (3.7.2+)
+* `R.dimen.threads_scroll_down_button_margin` - scroll down button margin (3.7.2+)
+* `R.dimen.threads_scroll_down_button_elevation` - scroll down button elevation (3.7.2+)
 
-* `R.color.threads_chat_unread_msg_sticker_background` - цвет индикатора о непрочитанных сообщениях
-* `R.color.threads_chat_unread_msg_count_text` - цвет текста на индикаторе о непрочитанных сообщениях
+* `R.color.threads_chat_unread_msg_sticker_background` - unread message counter badge color
+* `R.color.threads_chat_unread_msg_count_text` - unread message counter badge text color
 
-#### Поле ввода сообщения
-* `R.color.threads_input_hint` - цвет текста подсказок в виджетах ввода текста
-* `R.color.threads_input_background` - цвет фона поля ввода текста
-* `R.color.threads_input_text` - цвет шрифта поля ввода сообщения
-* `R.drawable.threads_ic_attachment_button` - иконка кнопки прикрепления файлов
-* `R.drawable.threads_ic_send_button` - иконка кнопки отправки сообщений
-* `R.string.threads_input_hint` - подсказка в поле ввода сообщения
-* `R.dimen.threads_input_height` - высота поля ввода сообщения
-* `R.drawable.threads_chat_input_background` - фон поля ввода сообщения
+#### User message input layout
+* `R.color.threads_input_background` - input layout background
+* `R.drawable.threads_ic_attachment_button` - attachment button icon
+* `R.drawable.threads_ic_send_button` - send button icon
+* `R.color.threads_input_text` - EditText color
+* `R.color.threads_input_hint` - EditText hint color
+* `R.string.threads_input_hint` - EditText hint
+* `R.dimen.threads_input_height` - EditText height
+* `R.drawable.threads_chat_input_background` - EditText background
 
 #### Пуш нотификации
 * `R.drawable.default_push_icon` - дефолтная иконка в пуш-сообщении. В случае если сообщение не содержит изображения собеседника - это будет большая иконка, в случае если сообщение его содержит - маленькая круглая иконка в нижнем правом углу аватара собеседника
