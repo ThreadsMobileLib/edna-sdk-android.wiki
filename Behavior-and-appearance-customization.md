@@ -73,8 +73,8 @@ Resource list:
 * `R.color.threads_chat_outgoing_message_bubble` - outgoing message bubble color.
 * `R.drawable.thread_incoming_bubble` - incoming message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_incoming_bubble.9.png]])
 * `R.drawable.thread_outgoing_bubble` - outgoing message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_outgoing_bubble.9.png]])
-* `R.color.threads_chat_icons_tint` - chat icon color (also affects file icon color on File and Media screen)
-* `R.color.threads_chat_connection_message` - affects consultant typing text color, thread resolution request text color, unread messages text color, date header text color (Chat screen and File and Media screen)  
+* `R.color.threads_chat_icons_tint` - chat icon color (also affects file icon color on Files and Media screen)
+* `R.color.threads_chat_connection_message` - affects consultant typing text color, thread resolution request text color, unread messages text color, date header text color (Chat screen and Files and Media screen)  
 * `R.color.threads_chat_system_message` - survey text color
 * `R.color.threads_icon_and_separators_color` - affects survey divider and thread resolution request divider colors
 * `R.drawable.threads_operator_avatar_placeholder` - avatar placeholder (used when consultant doesn't have avatar or SDK failed to download avatar)
