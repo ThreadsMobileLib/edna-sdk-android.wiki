@@ -143,13 +143,13 @@ Resource list:
 * `R.dimen.threads_input_height` - EditText height
 * `R.drawable.threads_chat_input_background` - EditText background
 
-#### Пуш нотификации
-* `R.drawable.default_push_icon` - дефолтная иконка в пуш-сообщении. В случае если сообщение не содержит изображения собеседника - это будет большая иконка, в случае если сообщение его содержит - маленькая круглая иконка в нижнем правом углу аватара собеседника
-* `R.string.threads_push_title` - текст заголовка пуш сообщений
-* `R.color.threads_push_background` - цвет подложки под иконкой в уведомлении в шторке (пуш-сообщения)
-* `R.color.nougat_push_accent` - цвет заголовка и иконки в заголовке в пуш сообщения для android N
-* `R.color.threads_quick_reply_message_background` - цвет фона входящего сообщения в быстром ответе, по умолчанию = `R.color.threads_chat_incoming_message_bubble`
-* `R.color.threads_quick_reply_message_text_color` - цвет текста входящего сообщения в быстром ответе , по умолчанию = `R.color.threads_incoming_message_text` 
+#### Push notifications
+* `R.drawable.default_push_icon` - push notification icon. If push notification doesn't contain consultant avatar this icon is going to be used as a main push notification image, otherwise it is going to be used as a small icon in the right bottom of consultant avatar
+* `R.string.threads_push_title` - push notification title text
+* `R.color.threads_push_background` - push notification icon background
+* `R.color.threads_nougat_push_accent` - push notification text and icon color для Android N and newer
+* `R.color.threads_notification_quick_reply_message_background` - quick answer incoming message background color (default value `R.color.threads_chat_incoming_message_bubble`)
+* `R.color.threads_notification_quick_reply_message_text_color` - quick answer incoming message text color (default value `R.color.threads_incoming_message_text`)
 
 #### Запрос на досрочное завершение чата
 * `R.string.threads_request_to_resolve_thread` - основной текст, который выводится при отображении запроса на досрочное завершение чата
