@@ -22,6 +22,7 @@
 #### [[Integration (Treads Gate)]]
 #### [[Integration (PushLib Lite)]]
 #### [[Behavior and appearance customization]]
+#### [[edna Chan Center Android API (eng)]]
 ### [[Version 2.x.y]]
 #### [[Integration]]
 #### [[Behavior and appearance]]  
