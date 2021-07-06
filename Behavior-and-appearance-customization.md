@@ -66,7 +66,7 @@ Resource list:
 * `R.color.threads_chat_toolbar_menu_item` - OverflowMenu text color
 * `R.color.threads_chat_toolbar_hint` - Toolbar hint text color
 
-#### Chat screen
+#### Chat layout
 * `R.color.threads_chat_background` - background color that is used on Chat screen, Consultant Info screen as well as Quick answer dialog background color (doesn't affect Gallery and Camera screens)
 * `R.color.threads_chat_highlighting` - message highlight color
 * `R.color.threads_chat_incoming_message_bubble` - incoming message bubble color. Also affects outgoing message file icon color
@@ -107,18 +107,18 @@ Resource list:
 * `R.drawable.timestamp_incoming_underlayer` - incoming image message timestamp background
 * `R.drawable.timestamp_outgoing_underlayer` - outgoing image message timestamp background
 
-#### Экран списка вложений
-* `R.color.threads_files_medias_screen_background` - цвет фона экрана списка вложений
-* `R.color.threads_files_list` - цвет текста на экране списка вложений
+#### Files and Media screen
+* `R.color.threads_files_medias_screen_background` - Files and Media screen background color
+* `R.color.threads_files_list` - Files and Media screen text color
 
-### Экран просмотра изображений
-* `R.color.threads_attachments_toolbar_background"- цвет тулбара
-* `R.color.threads_attachments_toolbar_text" - цвет текста в тулбаре
-* `R.color.threads_attachments_background` - цвет фон
-* `R.color.threads_attachments_author_text_color` - цвет автора
-* `R.color.threads_attachments_date_text_color` - цвет даты
-* `R.dimen.threads_attachments_author_text_size` - размерш шрифта автора
-* `R.dimen.threads_attachments_date_text_size` - размер шрифта даты
+### Images screen
+* `R.color.threads_attachments_toolbar_background"- toolbar color
+* `R.color.threads_attachments_toolbar_text" - toolbar text color
+* `R.color.threads_attachments_background` - Images screen background color
+* `R.color.threads_attachments_author_text_color` - sender name text color
+* `R.color.threads_attachments_date_text_color` - date text color
+* `R.dimen.threads_attachments_author_text_size` - sender name text size
+* `R.dimen.threads_attachments_date_text_size` - date text size
 
 #### Кнопка прокрутки чата к последнему сообщению и индикатор непрочитанных сообщений
 * `R.drawable.threads_scroll_down_btn_back` - ресурс был удалён (нужно использовать новые ресуры threads_scroll_down_*) (удалён в 3.7.2)
