@@ -195,11 +195,11 @@ Resource list:
 * R.color.threads_record_button_icon - record button icon color
 * R.color.threads_record_button_small_mic - flashing microphone button icon color
 
-##### Для управления стилями слайдеров (которые управляют воспроизведением голосовых сообщений) были добавлены три стиля: 
+##### Voice message Sliders: 
 
-* ThemeOverlay.ChatCenter.Slider.User - стиль слайдера сообщения пользователя
-* ThemeOverlay.ChatCenter.Slider.Consult - стиль слайдера сообщения оператора
-* ThemeOverlay.ChatCenter.Slider.Preview - стиль слайдера превью-сообщения (перед отправкой сообщения)
+* ThemeOverlay.ChatCenter.Slider.User - outgoing message Slider ThemeOverlay
+* ThemeOverlay.ChatCenter.Slider.Consult - incoming message Slider ThemeOverlay
+* ThemeOverlay.ChatCenter.Slider.Preview - message preview Slider ThemeOverlay
 
-#### Другое
-* `R.string.threads_channel_name` - ресурс для настройки названия канала, в который отправляются уведомления библиотеки (3.7.2+)
+#### Other
+* `R.string.threads_channel_name` - push notification channel name used by SDK (3.7.2+)
