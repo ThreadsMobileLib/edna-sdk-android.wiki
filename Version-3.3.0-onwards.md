@@ -1,6 +1,6 @@
 ### edna Chat Center Android SDK
 
-The library's primary goal is to enable user to exchange messages with technical support staff. Library provides user interface that can be used in host application. Under the hood library implements interaction with edna Chan Center backend.
+The library's primary goal is to enable user to exchange messages with technical support staff. Library provides user interface that can be used in host application. Under the hood library implements interaction with edna Chat Center backend.
 
 Library support two transport types:
 * Threads gate (websockets)
