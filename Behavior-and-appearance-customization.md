@@ -151,49 +151,49 @@ Resource list:
 * `R.color.threads_notification_quick_reply_message_background` - quick answer incoming message background color (default value `R.color.threads_chat_incoming_message_bubble`)
 * `R.color.threads_notification_quick_reply_message_text_color` - quick answer incoming message text color (default value `R.color.threads_incoming_message_text`)
 
-#### Запрос на досрочное завершение чата
-* `R.string.threads_request_to_resolve_thread` - основной текст, который выводится при отображении запроса на досрочное завершение чата
-* `R.string.threads_request_to_resolve_thread_close` - текст на кнопке согласия с досрочным завершением чата (завершить консультацию)
-* `R.string.threads_request_to_resolve_thread_open` - текст на кнопке отказа от досрочного завершения чата (продолжить консультацию)
+#### Thread resolution request
+* `R.string.threads_request_to_resolve_thread` - thread resolution request text
+* `R.string.threads_request_to_resolve_thread_close` - confirmation button (if user wants to finish conversation)
+* `R.string.threads_request_to_resolve_thread_open` - cancel button (if user wants to continue conversation)
+* `R.color.threads_survey_choices_text` - confirmation and cancel button text color
 
-#### Опросы
-* `R.drawable.threads_binary_survey_like_unselected` - Иконка бинарного опроса для положительного не выбранного ответа
-* `R.drawable.threads_binary_survey_like_selected` - Иконка бинарного опроса для положительного выбранного ответа
-* `R.drawable.threads_binary_survey_dislike_unselected` - Иконка бинарного опроса для отрицательного не выбранного ответа
-* `R.drawable.threads_binary_survey_dislike_selected` - Иконка бинарного опроса для отрицательного выбранного ответа
-* `R.drawable.threads_options_survey_unselected` - Иконка небинарного опроса для невыбранного ответа (напр, пустая звездочка)
-* `R.drawable.threads_options_survey_selected` - Иконка небинарного опроса для выбранного ответа (напр, звездочка с заливкой)
-* `R.color.threads_survey_selected_icon_tint` - Цветовой фильтр на иконку выбранного ответа (касается и бинарного и не бинарного опросов)
-* `R.color.threads_survey_unselected_icon_tint` - Цветовой фильтр на иконку невыбранного ответа (касается и бинарного и не бинарного опросов)
-* `R.color.threads_survey_choices_text` - Цвет текста ответов на опрос досрочного завершения
+#### Survey
+* `R.drawable.threads_binary_survey_like_unselected` - binary survey positive reply unselected icon
+* `R.drawable.threads_binary_survey_like_selected` - binary survey positive reply selected icon
+* `R.drawable.threads_binary_survey_dislike_unselected` - binary survey negative reply unselected icon
+* `R.drawable.threads_binary_survey_dislike_selected` - binary survey negative reply selected icon
+* `R.drawable.threads_options_survey_unselected` - rating survey reply unselected icon (i.e., outlined star icon)
+* `R.drawable.threads_options_survey_selected` - rating survey reply selected icon(i.e., filled star icon)
+* `R.color.threads_survey_selected_icon_tint` - selected icon tint (affects both binary and rating survey icons)
+* `R.color.threads_survey_unselected_icon_tint` - unselected icon tint (affects both binary and rating survey icons)
 
-#### Сообщения о расписании (доступность чата)
-* `R.drawable.threads_schedule_icon` - иконка сообщения о расписании
-* `R.color.threads_schedule_text` - цвет текста в сообщении о расписании
+#### Schedule message (chat availability info)
+* `R.drawable.threads_schedule_icon` - schedule icon
+* `R.color.threads_schedule_text` - schedule text color
 
-#### Системные сообщения
-* `R.color.threads_system_message_text_size` - размер шрифта системных уведомлений
-* `R.color.threads_chat_new_system_message` - цвет текста системных уведомлений
-* `R.dimen.threads_system_message_left_right_padding` - паддинг в начале и конце уведомления
-* `R.color.threads_system_message_link` - цвет ссылок в системных уведомлениях
+#### System messages
+* `R.color.threads_system_message_text_size` - system message text size
+* `R.color.threads_chat_new_system_message` - system message text color
+* `R.dimen.threads_system_message_left_right_padding` - system message left and right padding
+* `R.color.threads_system_message_link` - system message link text color
 
-#### Кастомизация голосовых сообщений (3.8.0+)
+#### Voice message (3.8.0+)
 
-##### Для управления стилями кнопок воспроизведения голосовых сообщений были добавлены следующие атрибуты:
+##### Voice message play/pause buttons:
 
-* R.drawable.threads_voice_message_play - иконка кнопки воспроизведения
-* R.drawable.threads_voice_message_pause - иконка кнопки паузы
-* R.color.threads_incoming_play_pause_button - цвет иконки воспроизведения/паузы сообщения оператора
-* R.color.threads_outgoing_play_pause_button - цвет иконки воспроизведения/паузы сообщения пользователя
-* R.color.threads_preview_play_pause_button - цвет иконки воспроизведения/паузы превью-сообщения
+* R.drawable.threads_voice_message_play - play button icon
+* R.drawable.threads_voice_message_pause - pause button icon
+* R.color.threads_incoming_play_pause_button - incoming message play/pause button icon color
+* R.color.threads_outgoing_play_pause_button - outgoing message play/pause button icon color
+* R.color.threads_preview_play_pause_button - message preview play/pause button icon color
 
-##### Для управления стилем кнопки записи голосовых сообщений были добавлены следующие атрибуты:
+##### Voice message record button:
 
-* R.drawable.threads_record_button_icon - иконка кнопки записи голосового сообщения
-* R.drawable.threads_record_button_small_mic - иконка мигающего микрофона
-* R.color.threads_record_button_background - цвет бэкграунда кнопки записи голосового сообщения
-* R.color.threads_record_button_icon - цвет иконки кнопки записи голосового сообщения
-* R.color.threads_record_button_small_mic - цвет иконки мигающей иконки микрофона
+* R.drawable.threads_record_button_icon - record button icon
+* R.drawable.threads_record_button_small_mic - flashing microphone button icon
+* R.color.threads_record_button_background - record button background color
+* R.color.threads_record_button_icon - record button icon color
+* R.color.threads_record_button_small_mic - flashing microphone button icon color
 
 ##### Для управления стилями слайдеров (которые управляют воспроизведением голосовых сообщений) были добавлены три стиля: 
 
