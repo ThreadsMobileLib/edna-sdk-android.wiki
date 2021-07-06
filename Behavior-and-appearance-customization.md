@@ -12,7 +12,7 @@ You can customize chat behavior using `ChatStyle` methods:
 * `setInputEnabledDuringQuickReplies(boolean inputEnabledDuringQuickReplies)` - input EditText is enabled when quick replies dialog is visible, default value `false`
 
 ## Font configuration
-You can customize fonts using `ChatStyle` methods. path parameter is a path to required font located in `assets` folder - i.e., `“fonts/font_name.ttf”`.
+You can customize fonts using `ChatStyle` methods. `path` parameter is a path to a required font located in `assets` folder - i.e., `“fonts/font_name.ttf”`.
 * `setDefaultFontBold(String path)` - general chat Bold font 
 * `setDefaultFontLight(String path)` - general chat Light font
 * `setDefaultFontRegular(String path)` - general chat Regular font
