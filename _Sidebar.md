@@ -22,7 +22,7 @@
 #### [[Integration (Treads Gate)]]
 #### [[Integration (PushLib Lite)]]
 #### [[Behavior and appearance customization]]
-#### [[edna Chan Center Android API (eng)]]
+#### [[edna Chat Center Android API (eng)]]
 ### [[Version 2.x.y]]
 #### [[Integration 2.x.y]]
 #### [[Behavior and appearance 2.x.y]]  
