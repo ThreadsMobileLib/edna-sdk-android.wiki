@@ -98,14 +98,14 @@ Resource list:
 * `R.color.threads_outgoing_message_image_sent_icon` - outgoing image message status "Sent"(check mark) icon color
 * `R.color.threads_outgoing_message_image_received_icon` - outgoing image message status "Read"(double check mark) icon color
 * `R.color.threads_outgoing_message_image_not_send_icon` - outgoing image message status "Not sent" icon color
-* `R.drawable.threads_message_sent` - иконка статуса "Отправлено" (галочка) на сообщении клиента
-* `R.drawable.threads_message_received` - иконка статуса "Прочитано" (двойная галочка) на сообщении клиента
-* `R.drawable.threads_message_waiting` - иконка статуса "Не отправлено" на сообщении клиента
-* `R.drawable.threads_message_image_sent` - иконка статуса "Отправлено" (галочка) на сообщении с изображением
-* `R.drawable.threads_image_message_received` - иконка статуса "Прочитано" (двойная галочка) на сообщении с изображением
-* `R.drawable.threads_message_image_waiting` - иконка статуса "Не отправлено" на сообщении с изображением
-* `R.drawable.timestamp_incoming_underlayer` - бэкграунд подложки под временем на входящем сообщении с изображением
-* `R.drawable.timestamp_outgoing_underlayer` - бэкграунд подложки под временем на исходящем сообщении с изображением
+* `R.drawable.threads_message_sent` - outgoing message status "Sent"(check mark) icon
+* `R.drawable.threads_message_received` - outgoing message status "Read"(double check mark) icon
+* `R.drawable.threads_message_waiting` - outgoing message status "Not sent" icon
+* `R.drawable.threads_message_image_sent` - outgoing image message status "Sent"(check mark) icon
+* `R.drawable.threads_image_message_received` - outgoing image message status "Read"(double check mark) icon
+* `R.drawable.threads_message_image_waiting` - outgoing image message status "Not sent" icon
+* `R.drawable.timestamp_incoming_underlayer` - incoming image message timestamp background
+* `R.drawable.timestamp_outgoing_underlayer` - outgoing image message timestamp background
 
 #### Экран списка вложений
 * `R.color.threads_files_medias_screen_background` - цвет фона экрана списка вложений
