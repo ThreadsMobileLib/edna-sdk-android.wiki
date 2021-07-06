@@ -107,24 +107,24 @@ For example:
   "customField":"customValue"
 }
 ```
-* `appMarker` - application unique id. edna Chat Center backend can work with multiple Android apps. You need to configure `appMarker` in mobile applications and backend. Any unique string can be used as `appMarker`. Android and iOS apps should use the same `appMarker`. For more information refer to [[Behavior and appearance]]
+* `appMarker` - application unique id. edna Chat Center backend can work with multiple Android apps. You need to configure `appMarker` in mobile applications and backend. Any unique string can be used as `appMarker`. Android and iOS apps should use the same `appMarker`. For more information refer to [[Behavior and appearance customization]]
 * `clientIdEncrypted` - should be true, if `clientId` is encrypted.
 
 ## ThreadsLib.applyChatStyle(ChatStyle chatStyle)
 
-Необходимо использовать для кастомизации внешнего вида чата. Подробнее см [[Настройка поведения и внешнего вида]]
+Used for chat customization. For more information refer to [[Behavior and appearance customization]]
 
 ## ThreadsLib.logoutClient(@NonNull final String clientId)
 
-Необходимо использовать для логаута юзера (бэкенд перестаёт пытаться доставить сообщения для данного пользователя на устройство)
-* `clientId` - уникальный идентификатор клиента
+Used to log out user (backend stops sending messages to this user)
+* `clientId` - client unique id
 
 ## ThreadsLib.reloadHistory()
 
-Необходимо использовать для принудительной загрузки истории чата.
+Used to force history reload.
 
 ## ThreadsLib.sendMessage(@Nullable String message, @Nullable File file)
 
-Необходимо использовать для отправки произвольного сообщения от лица клиента (необходимо, чтобы хотя бы один из двух параметров (message или file) был не равен null). Настройки сервера по умолчанию позволяют отправлять файлы размером до 30 мб.
-* `message` - текст сообщения
-* `file` - файл
+Used to send any outgoing message from outside of Chat screen (at least one param (either message or file) should not be null). Backend default configuration allows up to 30 mb files.
+* `message` - message text
+* `file` - file
