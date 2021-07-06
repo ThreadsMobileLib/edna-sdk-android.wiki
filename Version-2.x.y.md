@@ -16,5 +16,5 @@ Message types:
 * [[edna Android API (eng) 2.x.y]]  
 
 ### Contacts:
-https://threads.im  
+https://edna.io/products-chat-center/  
 support@edna.ru
