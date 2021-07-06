@@ -11,11 +11,9 @@ Message types:
     * attached file.
 
 ### Table of contents
-* [[Integration]]  
-* [[Behavior and appearance]]  
-* [[Visual layout]]  
-* [[edna Android API (eng)]]
-* [[Change log]]
+* [[Integration 2.x.y]]  
+* [[Behavior and appearance 2.x.y]]
+* [[edna Android API (eng) 2.x.y]]  
 
 ### Contacts:
 https://threads.im  
