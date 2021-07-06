@@ -59,22 +59,22 @@ Resource list:
 * `R.string.threads_searching_operator` - Toolbar title when consultant search is in progress (default value "Searching operator...")
 * `R.string.threads_unknown_operator` - Toolbar title when consultant joined, if consultant name is unknown (default value "Unknown")
 * `R.string.threads_operator_subtitle` - Toolbar subtitle when consultant joined, if organization unit is unknown or hidden (default value "Operator")
-* `R.color.threads_chat_toolbar` - Toolbar color that is used on Chat screen, Gallery Picker screen, Files and media screen as well as Quick answer dialog header background color (that is shown after push notification tap).
+* `R.color.threads_chat_toolbar` - Toolbar color that is used on Chat screen, Gallery screen, Files and media screen as well as Quick answer dialog header background color (that is shown after push notification tap).
 * `R.color.threads_chat_toolbar_context_menu` - context menu Toolbar color (quote/copy buttons are active) (3.7.2+)
 * `R.color.threads_chat_toolbar_text` - Toolbar text color that is used on Chat screen, Consultant Info screen, Files and Media screen as well as Quick answer dialog header text color (that is shown after push notification tap)
 * `R.color.threads_chat_status_bar` - Status bar color that is used on Chat screen, Files and media screen as well as status bar color when Quick answer dialog is shown
 * `R.color.threads_chat_toolbar_menu_item` - OverflowMenu text color
 * `R.color.threads_chat_toolbar_hint` - Toolbar hint text color
 
-#### Основная область чата
-* `R.color.threads_chat_background` - цвет фона экранов чата, профиля консультанта и диалога “быстрого ответа” (не касается экранов галереи изображений и камеры)
-* `R.color.threads_chat_highlighting` - цвет подсветки сообщений
-* `R.color.threads_chat_incoming_message_bubble` - цвет “пузырьков” входящих сообщений. Также отвечает за цвет иконки файла в исходящих сообщениях
-* `R.color.threads_chat_outgoing_message_bubble` - цвет “пузырьков” исходящих сообщений.
-* `R.drawable.thread_incoming_bubble` - фон для сообщения оператора (лучше использовать формат 9.png, [[пример ресурса|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_incoming_bubble.9.png]])
-* `R.drawable.thread_outgoing_bubble` - фон для сообщения клиента (лучше использовать формат 9.png, [[пример ресурса|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_outgoing_bubble.9.png]])
-* `R.color.threads_chat_icons_tint` - цвет основных иконок чата, а также иконок файлов на экране списка файлов
-* `R.color.threads_chat_connection_message` - цвет текста сообщений о тайпинге оператора, запроса на завершение треда, непрочитанных сообщениях; цвет подзаголовока даты на экранах чата и списка вложений 
+#### Chat
+* `R.color.threads_chat_background` - background color that is used on Chat screen, Consultant Info screen as well as Quick answer dialog background color (doesn't affect Gallery and Camera screens)
+* `R.color.threads_chat_highlighting` - message highlight color
+* `R.color.threads_chat_incoming_message_bubble` - incoming message bubble color. Also affects outgoing message file icon color
+* `R.color.threads_chat_outgoing_message_bubble` - outgoing message bubble color.
+* `R.drawable.thread_incoming_bubble` - incoming message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_incoming_bubble.9.png]])
+* `R.drawable.thread_outgoing_bubble` - outgoing message background (it is advised to use 9.png format, [[example resource|https://github.com/ThreadsMobileLib/threads-sdk-android/blob/master/app/src/main/res/drawable-xxhdpi/alt_thread_outgoing_bubble.9.png]])
+* `R.color.threads_chat_icons_tint` - chat icon color (also affects file icon color on File and Media screen)
+* `R.color.threads_chat_connection_message` - цвет текста сообщений о тайпинге оператора, запроса на завершение треда, непрочитанных сообщениях; цвет подзаголовка даты на экранах чата и списка вложений 
 * `R.color.threads_chat_system_message` - цвет текста опросов о качестве обслуживания
 * `R.color.threads_icon_and_separators_color` - цвет разделителей запросов на завершение треда и опросов о качестве обслуживания
 * `R.drawable.threads_operator_avatar_placeholder` - аватар оператора, у которого нет аватара (или в случае ошибки его получения с сервера)
