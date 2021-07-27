@@ -11,7 +11,7 @@ Optional parameters are included to the setters: `setClientIdSignature`, `setUse
 ## 2.48.0
 * Added typing spying
 * Added the display of agent's department, enabled in `ChatStyleBuilder.setChatSubtitleShowConsultOrgUnit(true)` (disabled by default)
-* **IMPORTANT:** Added dependancy `implementation "com.jakewharton.rxbinding3:rxbinding:3.0.0-alpha2"`
+* **IMPORTANT:** Added dependency `implementation "com.jakewharton.rxbinding3:rxbinding:3.0.0-alpha2"`
 * Hiding of menu button during operator search removed
 * Bug fixed: unknown symbol at the end of the message on the earlier versions of Android
 * Bug fixed: search error leading to the loss of the toolbar content and transition "back" from the chat
