@@ -101,7 +101,6 @@ The welcome screen is displayed when there are no messages in the chat
 * `R.color.threads_chat_toolbar` - цthe color of the toolbar on the chat screens (except the screens of the image and camera gallery) and the subtitle of the “quick answer” chat opened by a push notification
 * `R.color.threads_chat_toolbar_text` - the color of fonts and icons on the toolbar in the chat screens (except the screens of the image and camera gallery
 * `R.color.threads_chat_status_bar` - the color of the status bar on the chat screens (except the screens of the image and camera gallery)
-* `R.bool.threads_chat_is_light_status_bar` - true, if status bar is light, otherwise false (light status bar has dark icons and vice versa). Default value is false. Corresponds to View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR (3.8.5+)
 * `R.color.threads_chat_toolbar_menu_item` - the color of the text of the drop-down menu list
 * `R.color.threads_chat_toolbar_hint` - – the color of the hints in the toolbar search
 
