@@ -63,6 +63,7 @@ Resource list:
 * `R.color.threads_chat_toolbar_context_menu` - context menu Toolbar color (quote/copy buttons are active) (3.7.2+)
 * `R.color.threads_chat_toolbar_text` - Toolbar text color that is used on Chat screen, Consultant Info screen, Files and Media screen as well as Quick answer dialog header text color (that is shown after push notification tap)
 * `R.color.threads_chat_status_bar` - Status bar color that is used on Chat screen, Files and media screen as well as status bar color when Quick answer dialog is shown
+* `R.bool.threads_chat_is_light_status_bar` - true, if status bar is light, otherwise false (light status bar has dark icons and vice versa). Default value is false. Corresponds to View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR (3.8.5+)
 * `R.color.threads_chat_toolbar_menu_item` - OverflowMenu text color
 * `R.color.threads_chat_toolbar_hint` - Toolbar hint text color
 
