@@ -78,7 +78,7 @@ Resource list:
 * `R.color.threads_chat_connection_message` - affects consultant typing text color, thread resolution request text color, unread messages text color, date header text color (Chat screen and Files and Media screen)  
 * `R.color.threads_chat_system_message` - survey text color
 * `R.color.threads_icon_and_separators_color` - affects survey divider and thread resolution request divider colors
-* `R.drawable.threads_operator_avatar_placeholder` - avatar placeholder (used when consultant doesn't have avatar or SDK failed to download avatar)
+* `R.drawable.threads_operator_avatar_placeholder` - avatar placeholder (used when consultant doesn't have avatar or SDK failed to download avatar) (starting with 3.8.6 vector drawables can be used)
 * `R.dimen.threads_operator_photo_size` - consultant message avatar size (default value 40dp). You can set value to 0 if you want to hide avatar. There is no additional param to control avatar visibility.
 * `R.dimen.threads_system_operator_photo_size` - consultant typing message avatar size (default value 40dp). You can set value to 0 if you want to hide avatar. There is no additional param to control avatar visibility.
 * `R.drawable.threads_image_placeholder` - image placeholder (used when SDK failed to download image)
