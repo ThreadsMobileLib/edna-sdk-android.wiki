@@ -202,5 +202,10 @@ Resource list:
 * ThemeOverlay.ChatCenter.Slider.Consult - incoming message Slider ThemeOverlay
 * ThemeOverlay.ChatCenter.Slider.Preview - message preview Slider ThemeOverlay
 
+##### Quick replies (3.8.6+):
+
+* `R.drawable.threads_quick_reply_button_background`- quick reply background
+* `R.color.threads_quick_reply_text_color`- quick reply background text color
+
 #### Other
 * `R.string.threads_channel_name` - push notification channel name used by SDK (3.7.2+)
