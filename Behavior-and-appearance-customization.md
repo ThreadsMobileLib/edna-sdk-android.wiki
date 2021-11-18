@@ -167,6 +167,7 @@ Resource list:
 * `R.drawable.threads_options_survey_selected` - rating survey reply selected icon(i.e., filled star icon)
 * `R.color.threads_survey_selected_icon_tint` - selected icon tint (affects both binary and rating survey icons)
 * `R.color.threads_survey_unselected_icon_tint` - unselected icon tint (affects both binary and rating survey icons)
+*  `ChatStyle.surveyCompletionDelay` - зsurvey completion delay in milliseconds, within which the evaluation can be changed. By default, 2,000. It is configurable in `ChatStyleBuilder.setSurveyStyle`
 
 #### Schedule message (chat availability info)
 * `R.drawable.threads_schedule_icon` - schedule icon
