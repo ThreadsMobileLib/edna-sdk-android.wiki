@@ -56,6 +56,7 @@ Resource list:
 
 #### Toolbar
 * `R.string.threads_contact_center` - Toolbar title when there is no active thread (default value "Contact center")
+* `R.bool.threads_chat_fixed_chat_title` - setting that allows you to set default text in Toolbar regardless of the chat state (3.8.7+)
 * `R.string.threads_searching_operator` - Toolbar title when consultant search is in progress (default value "Searching operator...")
 * `R.string.threads_unknown_operator` - Toolbar title when consultant joined, if consultant name is unknown (default value "Unknown")
 * `R.string.threads_operator_subtitle` - Toolbar subtitle when consultant joined, if organization unit is unknown or hidden (default value "Operator")
@@ -208,5 +209,12 @@ Resource list:
 * `R.drawable.threads_quick_reply_button_background`- quick reply background
 * `R.color.threads_quick_reply_text_color`- quick reply background text color
 
+##### Empty chat state (3.8.7+):
+* `R.color.threads_empty_state_background`- background color
+* `R.color.threads_empty_state_progress`- spinner color
+* `R.color.threads_empty_state_hint`- hint text color
+* `R.string.loading`- hint text
+
 #### Other
 * `R.string.threads_channel_name` - push notification channel name used by SDK (3.7.2+)
+* `R.integer.max_count_attached_images` - setting that controls the number of photos a client can select to attach to their message (3.8.7+)
