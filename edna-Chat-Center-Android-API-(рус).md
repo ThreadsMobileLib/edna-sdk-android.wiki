@@ -1,3 +1,23 @@
+## Использование внутренних диплинков
+
+Библиотека позволяет использовать внутренние диплинки.
+Например, если в сообщении встречается тект вида:
+```
+earth://some.params?code={code}
+```
+И если вы создадите Activity, который будет запускаться Аction.VIEW. Для этого в манифесте указать для вашего активити фильтры:
+```
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="earth"
+                    android:host="*" />
+            </intent-filter>
+```
+То при клике на подобную ссылку, запуститься ваш указанный активити.
+
+
 ## ThreadsLib.init(ConfigBuilder configBuilder)
 
 ```
