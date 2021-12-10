@@ -1,3 +1,23 @@
+## Internal deep links usage
+
+The SDK allows you to use internal deep links. For example, a message contains text below:
+```
+earth://some.params?code={code}
+```
+If you create an Activity that will launch Аction.VIEW, when a client clicks on such a link, your specified activity will be launched. 
+Specify filters for your activation in the manifest:
+```
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="earth"
+                    android:host="*" />
+            </intent-filter>
+```
+
+
+
 ## ThreadsLib.init(ConfigBuilder configBuilder)
 
 ```
