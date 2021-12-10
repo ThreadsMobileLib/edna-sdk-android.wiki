@@ -84,6 +84,7 @@ Resource list:
 * `R.dimen.threads_system_operator_photo_size` - consultant typing message avatar size (default value 40dp). You can set value to 0 if you want to hide avatar. There is no additional param to control avatar visibility.
 * `R.drawable.threads_image_placeholder` - image placeholder (used when SDK failed to download image)
 * `R.array.threads_swipe_refresh_colors` - SwipeRefreshLayout progress indicator colors (3.7.2+)
+* `R.color.threads_consult_searching_progress_color` - progress loader color
 
 #### Message body
 * `R.color.threads_incoming_message_text` - incoming message text color
