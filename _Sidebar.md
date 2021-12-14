@@ -22,6 +22,7 @@
 
 ## [[ENG]]
 ### [[Version 3.3.0 onwards]]
+#### [[HMS push notifications]]
 #### [[Update to 3.8.2]]
 #### [[Integration (Treads Gate)]]
 #### [[Integration (PushLib Lite)]]
