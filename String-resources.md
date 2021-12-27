@@ -3,11 +3,12 @@ You can read resource localization instruction from Google here https://develope
 You need to override library resources in strings.xml (file location depends on required language):
 
 For example, for English:
-
+```
 MyProject/
     res/
        values-en/
            strings.xml
+```
 		   
 Full list of string resources that can be overridden:
 ```
