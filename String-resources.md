@@ -10,7 +10,7 @@ MyProject/
            strings.xml
 		   
 Full list of string resources that can be overridden:
-
+```
 <resources>
     <string name="threads_push_title">Threads</string>
     <string name="threads_media_description">Threads</string>
@@ -134,3 +134,4 @@ Full list of string resources that can be overridden:
     <string name="threads_achieve_images_count_limit_mesage">You\'ve reached the limit of images to send</string>
     <string name="loading"></string>
 </resources>
+```
