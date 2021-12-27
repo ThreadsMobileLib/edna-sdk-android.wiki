@@ -10,6 +10,7 @@ MyProject/
            strings.xml
 		   
 Full list of string resources that can be overridden:
+
 <resources>
     <string name="threads_push_title">Threads</string>
     <string name="threads_media_description">Threads</string>
