@@ -18,7 +18,7 @@
 #### [[edna Android API 2.x.y (рус)]]
 
 ### [[Графическая схема настроек внешнего вида]]
-### [[Строковые ресурсы]]
+### [[Локализация надписей]]
 ### [История изменений](https://github.com/ThreadsMobileLib/edna-sdk-android/releases)
 
 ## [[ENG]]
