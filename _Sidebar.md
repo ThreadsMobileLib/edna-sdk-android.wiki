@@ -35,5 +35,5 @@
 #### [[edna Android API (eng) 2.x.y]]
 
 ### [[Visual layout]]
-### [[String resources]]
+### [[Локализация надписей]]
 ### [Change log](https://github.com/ThreadsMobileLib/edna-sdk-android/releases)
