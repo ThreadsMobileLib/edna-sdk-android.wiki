@@ -116,7 +116,7 @@ Resource list:
 
 ### Images screen
 * `R.color.threads_attachments_toolbar_background"- toolbar color
-* `R.color.threads_attachments_toolbar_text" - toolbar text color
+* `R.color.threads_attachments_toolbar_text" - toolbar text and icon color
 * `R.color.threads_attachments_background` - Images screen background color
 * `R.color.threads_attachments_author_text_color` - sender name text color
 * `R.color.threads_attachments_date_text_color` - date text color
